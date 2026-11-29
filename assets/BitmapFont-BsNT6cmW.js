@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-Csq7mobx.js";
