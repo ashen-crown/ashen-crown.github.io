@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-DPP7Bg5-.js";
