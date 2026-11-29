@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-CTWi4AlR.js";
