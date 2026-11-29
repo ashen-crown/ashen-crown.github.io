@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-BkEA9r-3.js";
