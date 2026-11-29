@@ -1,0 +1,1 @@
+import{Er as e,uC as t}from"./GameContext-B7qk0lrY.js";var n=e();function r(){return(0,n.jsx)(`div`,{className:`iron-sluice-scene`,"aria-hidden":!0,style:{backgroundImage:`url(${t.open})`},children:(0,n.jsx)(`i`,{className:`iron-sluice-water`})})}export{r as t};
