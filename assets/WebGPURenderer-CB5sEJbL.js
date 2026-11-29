@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-BIdQ3J9w.js";
