@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-GP71oS4w.js";
