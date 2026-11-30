@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-GP71oS4w.js";
