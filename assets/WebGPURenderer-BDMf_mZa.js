@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-_now0WsT.js";
