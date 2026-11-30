@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-D70gEw6L.js";
