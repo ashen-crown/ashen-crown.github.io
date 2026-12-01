@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-C1PoB_e0.js";
