@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-BNN2cweW.js";
