@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-CQDP9LDO.js";
