@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-C1PoB_e0.js";

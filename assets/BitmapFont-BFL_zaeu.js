@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-D9s9Knaw.js";

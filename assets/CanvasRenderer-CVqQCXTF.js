@@ -1,0 +1,1 @@
+export{CanvasRenderer}from"./lib-D9s9Knaw.js";
