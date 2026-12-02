@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-c6GnPxue.js";
