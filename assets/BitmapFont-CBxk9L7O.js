@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-BI3grhnn.js";
