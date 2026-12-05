@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-f4Sul6po.js";

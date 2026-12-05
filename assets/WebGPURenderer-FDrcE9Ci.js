@@ -1,0 +1,1 @@
+export{WebGPURenderer}from"./lib-BVF2SPEZ.js";
