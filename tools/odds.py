@@ -10,8 +10,8 @@ from pathlib import Path
 
 SOURCE = Path(__file__).resolve().parent / "data/probability-disclosure.md"
 # Game repository commit the copy came from (checked with `probability-disclosure.mjs --check`).
-SOURCE_COMMIT = "873d6b6"
-SOURCE_DATE = "2026-11-18"
+SOURCE_COMMIT = "cf229fcf"
+SOURCE_DATE = "2026-12-05"
 
 # Long tables fold away so the page stays readable on a phone.
 FOLD = {"동료별 확률 (배너별)": "배너별 동료 확률 전체 보기", "장비별 확률": "장비별 확률 전체 보기"}
@@ -154,7 +154,7 @@ def render_en():
 <li>When a UR appears, it is the banner's featured UR 50% of the time; otherwise one of the other URs with equal odds.</li>
 <li>If you get a non-featured UR, your next UR is the featured one. This carries over between banners, so the featured UR takes at most 360 pulls.</li>
 <li>When an SSR appears, it is the banner's featured SSR 18.75% of the time; otherwise one of the other SSRs with equal odds. Rarity rates do not change.</li>
-<li>On every banner: featured UR 0.4% (0.8% when guaranteed), featured SSR 1.725%.</li>
+<li>On every banner: featured UR 0.4% (0.8% when guaranteed), featured SSR 0.7875%.</li>
 </ul>
 
 <h2>2. Gear summon</h2>
