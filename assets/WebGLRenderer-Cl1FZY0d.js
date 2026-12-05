@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-XoMU64CG.js";

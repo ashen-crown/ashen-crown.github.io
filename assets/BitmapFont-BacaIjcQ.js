@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-XoMU64CG.js";

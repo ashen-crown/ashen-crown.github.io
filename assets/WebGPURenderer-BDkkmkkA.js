@@ -1,0 +1,1 @@
+export{WebGPURenderer}from"./lib-XoMU64CG.js";
