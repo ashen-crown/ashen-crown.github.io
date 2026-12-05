@@ -1,0 +1,1 @@
+import{r as e}from"./GameContext-BE1z5y85.js";import{t}from"./monsterIntel-QqjfW02C.js";function n(){return e()?.save.bestiary??{}}function r(e){return t(n(),e)}export{r as n,n as t};
