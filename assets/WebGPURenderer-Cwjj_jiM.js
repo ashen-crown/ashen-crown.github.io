@@ -1,0 +1,1 @@
+export{WebGPURenderer}from"./lib-Cvfrc5Zm.js";
