@@ -1,0 +1,1 @@
+export{WebGPURenderer}from"./lib-BeN764JM.js";
