@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-BgDGyOy8.js";
