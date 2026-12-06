@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-2hYL2UiF.js";
