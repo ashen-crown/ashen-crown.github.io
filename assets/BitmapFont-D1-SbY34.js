@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-Byg_WiEd.js";

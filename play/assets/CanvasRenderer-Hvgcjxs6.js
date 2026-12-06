@@ -1,0 +1,1 @@
+export{CanvasRenderer}from"./lib-Byg_WiEd.js";
