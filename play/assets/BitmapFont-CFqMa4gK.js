@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-BKRn25Dx.js";
