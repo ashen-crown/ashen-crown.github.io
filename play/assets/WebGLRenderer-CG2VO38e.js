@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-h0dAMizc.js";

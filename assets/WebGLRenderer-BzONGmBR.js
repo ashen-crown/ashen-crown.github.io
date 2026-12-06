@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-Bi8py4qM.js";
