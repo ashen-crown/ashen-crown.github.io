@@ -1,0 +1,1 @@
+export{WebGPURenderer}from"./lib-BioU7fIB.js";
