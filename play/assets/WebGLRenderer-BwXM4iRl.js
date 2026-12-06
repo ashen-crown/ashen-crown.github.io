@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-BJ9wn5ZZ.js";

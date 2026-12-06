@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-TDsgxYj9.js";
