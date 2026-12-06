@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-JhFVIbr5.js";

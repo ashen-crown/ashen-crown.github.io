@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-DXgBRB67.js";
