@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-DF8kdgSP.js";
