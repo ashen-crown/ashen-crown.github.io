@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-Ca5u8SiV.js";

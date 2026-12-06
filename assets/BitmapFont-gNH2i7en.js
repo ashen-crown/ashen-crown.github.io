@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-Ca5u8SiV.js";
