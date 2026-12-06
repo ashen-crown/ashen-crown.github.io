@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-BKRn25Dx.js";
