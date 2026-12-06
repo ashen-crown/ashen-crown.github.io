@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-BeN764JM.js";

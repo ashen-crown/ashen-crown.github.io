@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-BeN764JM.js";
