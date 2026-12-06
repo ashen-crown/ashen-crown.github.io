@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-JhFVIbr5.js";
