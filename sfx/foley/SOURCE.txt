@@ -1,0 +1,13 @@
+# Combat Foley Sound Effects (CC0 1.0 Universal)
+
+- **Added Date**: 2026-12-06
+- **License**: Creative Commons Zero (CC0 1.0 Universal — Public Domain Dedication, commercial use allowed without attribution; see `LICENSE.txt`)
+- **Original Author**: Kenney (https://kenney.nl)
+- **Original Packs**:
+  1. Kenney Impact Sounds (`https://kenney.nl/assets/impact-sounds`)
+     - Verified CC0 mirror used for download: `https://github.com/Boyquotes/kenney-impact-sounds-for-godot` (main branch, `LICENSE` verified as CC0 1.0 Universal)
+     - Files (27 `.ogg` files): `impact_metal_{light,medium,heavy}_*.ogg`, `impact_punch_heavy_*.ogg`, `impact_plate_{medium,heavy}_*.ogg`, `impact_wood_{light,medium}_*.ogg`, `impact_plank_medium_000.ogg`, `impact_soft_heavy_*.ogg`, `impact_bell_heavy_*.ogg`, `impact_glass_{medium,heavy}_*.ogg`, `impact_mining_*.ogg`
+  2. Kenney RPG Audio (`https://kenney.nl/assets/rpg-audio`)
+     - Verified CC0 mirror used for download: `https://github.com/Boyquotes/kenney-rpg-audio-for-godot` (main branch, `LICENSE` verified as CC0 1.0 Universal)
+     - Files (7 `.ogg` files): `knife_slice.ogg`, `knife_slice_2.ogg`, `draw_knife_1.ogg`, `draw_knife_2.ogg`, `draw_knife_3.ogg`, `chop.ogg`, `metal_pot_1.ogg`
+- **Usage**: Loaded by `src/game/sfxBank.ts` as high-impact real-recorded Foley combat layers (blended with low-end sub-bass punch and existing sprites in `src/game/audio.ts` / `src/game/combatSfx.ts`).
