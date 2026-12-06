@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-DKSR1QnL.js";
