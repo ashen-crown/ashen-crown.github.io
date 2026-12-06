@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-CXWT1tsY.js";
