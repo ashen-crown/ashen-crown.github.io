@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-lP8Mr5dT.js";
