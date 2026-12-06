@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-CPFMy8q8.js";

@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-CPFMy8q8.js";
