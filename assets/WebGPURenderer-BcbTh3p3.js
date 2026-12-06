@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-Bi8py4qM.js";
