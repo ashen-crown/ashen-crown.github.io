@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-C4gHuiJn.js";
