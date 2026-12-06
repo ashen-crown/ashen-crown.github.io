@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-XT-eIYk3.js";
