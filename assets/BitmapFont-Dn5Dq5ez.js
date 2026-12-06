@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-Aukw922M.js";

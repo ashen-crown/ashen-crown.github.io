@@ -1,0 +1,1 @@
+export{WebGPURenderer}from"./lib-B60Ysem_.js";
