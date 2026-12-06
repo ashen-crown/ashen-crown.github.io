@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-CUJNn7FI.js";
