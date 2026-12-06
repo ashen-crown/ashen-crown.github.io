@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-Cyr6f9OH.js";
