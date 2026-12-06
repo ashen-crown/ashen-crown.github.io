@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-DU3lSHHX.js";
