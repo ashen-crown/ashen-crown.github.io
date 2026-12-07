@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-BFCMc45f.js";

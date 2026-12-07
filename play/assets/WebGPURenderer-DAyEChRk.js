@@ -1,0 +1,1 @@
+export{WebGPURenderer}from"./lib-BFCMc45f.js";
