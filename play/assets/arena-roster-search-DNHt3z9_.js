@@ -1,0 +1,1 @@
+import{_A as e,lk as t}from"./GameContext-_S0y7z8O.js";function n(n,r){let i=r.normalize(`NFKC`).trim().toLocaleLowerCase(`ko-KR`);return n.filter(n=>{let r=t[n.defId];return!!r&&(!i||[r.name,r.title,e(r.id)?.name,r.role].join(` `).normalize(`NFKC`).toLocaleLowerCase(`ko-KR`).includes(i))})}export{n as t};
