@@ -1,1 +1,0 @@
-export{CanvasRenderer}from"./lib-BY5cwMpX.js";

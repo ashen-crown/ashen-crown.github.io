@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-COtxdm5c.js";
