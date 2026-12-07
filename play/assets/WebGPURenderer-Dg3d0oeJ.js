@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-COtxdm5c.js";
