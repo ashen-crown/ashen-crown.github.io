@@ -1,8 +1,11 @@
-studio-crown-drop.ogg / .m4a — 실행 첫 화면 회사 로고 소리 (2026-11-24 희망 선택)
+studio-crown-drop.ogg / .mp3 — 실행 첫 화면 AAA 다크 판타지 스튜디오 로고 사운드 (2026-12-07 업그레이드)
 
-원본: "Metal Drop in Garage" by loganzsound, Freesound #874472
-https://freesound.org/people/loganzsound/sounds/874472/
-라이선스: CC0 1.0 (Public Domain Dedication) — 표기 의무 없음, 상업 사용 가능
-https://creativecommons.org/publicdomain/zero/1.0/
+구성 (48kHz Stereo · 총 4.6초 · Peak -0.30 dBFS · RMS -7.96 dBFS · 시네마틱 고음량 마스터링):
+- 0.00s ~ 0.45s: 어둠 속 흡입 라이저(Sub-Whoosh + 36Hz→73Hz 서브 스웰)
+- 0.45s (왕관 착지·4겹 임팩트 폭발 동기화):
+  1) 시네마틱 서브-베이스 붐(100Hz→36.7Hz D1 피치 드롭) + 저음 펀치(public/sfx/foley/impact_punch_heavy_000.ogg CC0 피치 다운)
+  2) 강화 대성당 거대 청동 종 타격·공명(impact_bell_heavy_000 0.46× + impact_bell_heavy_001 0.72× 스테레오 와이드 + D단조 주조 청동 벨 Hum·Prime·Tierce·Quint·Nominal 배음)
+  3) 다크 판타지 오케스트라 저음 브라스·스트링 5도/단조 화음(D2·A2·D3·F3·A3·D4)
+  4) 황금 렌즈플레어 & 불티 쉬머(D5·A5·D6) + 2.3초 대성당 홀 스테레오 리버브 & 아날로그 소프트 리미터
 
-가공(Claude): 앞 55ms 무음 자름, 45Hz 아래 잡음 줄임, 가벼운 압축, 첫 0.6초(처음 「쾅」) +9dB·낮은 소리 보강(11/25 희망 요청), 대리석 홀 잔향(1.7초) 12%, 6.6초로 맞추고 끝 0.5초 페이드, 부드러운 제한 후 최고 -1dBFS.
+라이선스: 자체 DSP 합성 + CC0 1.0 Foley(Kenney Impact Sounds) 기반 — 상업 사용 100% 가능, 표기 의무 없음.

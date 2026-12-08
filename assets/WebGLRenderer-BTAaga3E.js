@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-BxteO0Ix.js";
