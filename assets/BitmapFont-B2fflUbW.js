@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-8s18ewBG.js";
