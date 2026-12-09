@@ -1,0 +1,1 @@
+export{WebGPURenderer}from"./lib-CXp4popz.js";
