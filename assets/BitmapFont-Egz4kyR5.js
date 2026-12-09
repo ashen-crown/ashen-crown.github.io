@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-DG2dwq3p.js";
