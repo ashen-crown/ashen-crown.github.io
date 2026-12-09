@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-J8gu0wCv.js";
