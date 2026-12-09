@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-BgCsFJh8.js";

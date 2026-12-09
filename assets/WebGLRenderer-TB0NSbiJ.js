@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-DC-2iQQ7.js";
