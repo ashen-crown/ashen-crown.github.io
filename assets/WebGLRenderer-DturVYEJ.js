@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-DZ4FTM_m.js";
