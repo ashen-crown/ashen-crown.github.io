@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-DG2dwq3p.js";

@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-DG2dwq3p.js";
