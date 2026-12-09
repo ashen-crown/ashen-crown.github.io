@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-D63DoIDQ.js";
