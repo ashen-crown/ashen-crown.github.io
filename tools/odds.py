@@ -10,8 +10,8 @@ from pathlib import Path
 
 SOURCE = Path(__file__).resolve().parent / "data/probability-disclosure.md"
 # Game repository commit the copy came from (checked with `probability-disclosure.mjs --check`).
-SOURCE_COMMIT = "cf229fcf"
-SOURCE_DATE = "2026-12-05"
+SOURCE_COMMIT = "76bdb58"
+SOURCE_DATE = "2026-12-07"
 
 # Long tables fold away so the page stays readable on a phone.
 FOLD = {"동료별 확률 (배너별)": "배너별 동료 확률 전체 보기", "장비별 확률": "장비별 확률 전체 보기"}

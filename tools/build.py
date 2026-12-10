@@ -15,24 +15,24 @@ TEMPLATE = (ROOT / "tools/page.template.html").read_text(encoding="utf-8")
 META = {
     "ko": {
         "url": BASE,
-        "title": "Ashen Crown 애션 크라운 | 수집형 RPG · 외부 시험 참가 모집",
-        "description": "Ashen Crown(애션 크라운)은 동료 다섯과 실시간 전투를 지휘하고, 1인칭 유물 던전을 직접 탐험하고, 동료 10명으로 레이드 보스에 도전하고, 영토를 다스리는 PC 수집형 RPG입니다. 혼자 플레이하는 게임이며 외부 시험 참가자를 모집합니다.",
-        "keywords": "Ashen Crown, 애션 크라운, 에션 크라운, 에센 크라운, 수집형 RPG, 스팀 RPG, 인디 게임, 외부 시험, 베타 테스트",
-        "og_title": "Ashen Crown 애션 크라운 | 수집형 RPG",
-        "og_description": "직접 걸어 들어가는 1인칭 유물 던전, 동료 10명으로 맞서는 레이드, 영토 경영, 날아오는 공격을 막아 내는 전투. 외부 시험 참가자 모집 중.",
+        "title": "애션 크라운: 빈 왕좌의 새벽 (Ashen Crown) | 다크 판타지 수집형 RPG · 웹에서 바로 플레이",
+        "description": "Ashen Crown(애션 크라운)은 동료 다섯과 실시간 전투를 지휘하고, 1인칭 유물 던전을 직접 탐험하고, 동료 10명으로 레이드 보스에 도전하고, 영토를 다스리는 다크 판타지 수집형 RPG입니다. 웹에서 설치 없이 바로 해 볼 수 있고, 웹·안드로이드 테스터를 모집합니다.",
+        "keywords": "Ashen Crown, 애션 크라운, 에션 크라운, 에센 크라운, 수집형 RPG, 스팀 RPG, 인디 게임, 외부 시험, 베타 테스트, 웹게임, 테스터 모집, 빈 왕좌의 새벽",
+        "og_title": "애션 크라운: 빈 왕좌의 새벽 | 다크 판타지 수집형 RPG",
+        "og_description": "직접 걸어 들어가는 1인칭 유물 던전, 동료 10명으로 맞서는 레이드, 영토 경영, 날아오는 공격을 막아 내는 전투. 웹에서 바로 플레이, 테스터 모집 중.",
         "locale": "ko_KR", "alt_locale": "en_US",
-        "ld_description": "실시간 파티 전투, 1인칭 유물 던전 탐험, 동료 10명 레이드, 영토 경영을 갖춘 싱글 플레이 수집형 RPG.",
+        "ld_description": "실시간 파티 전투, 1인칭 유물 던전 탐험, 동료 10명 레이드, 영토 경영, 투기장·기사단을 갖춘 다크 판타지 수집형 RPG.",
         "nav": "메뉴", "dialog": "스크린샷",
     },
     "en": {
         "url": BASE + "en/",
-        "title": "Ashen Crown | Free-to-Play Collectible RPG · Playtest Sign-ups Open",
-        "description": "Ashen Crown is a single-player, free-to-play collectible RPG for PC: lead five companions in real-time battles, explore relic dungeons in first person, face raid bosses with ten companions, and rule your own lands. Coming to Steam. Playtest sign-ups are open.",
+        "title": "Ashen Crown: Dawn of the Empty Throne | Free-to-Play Collectible RPG · Play in Your Browser",
+        "description": "Ashen Crown: Dawn of the Empty Throne is a free-to-play dark fantasy collectible RPG: lead five companions in real-time battles, explore relic dungeons in first person, face raid bosses with ten companions, and rule your own lands. Play it now in your browser; coming to Steam and Google Play. Web and Android testers wanted.",
         "keywords": "Ashen Crown, collectible RPG, gacha RPG, Steam RPG, indie game, free to play, playtest, beta test",
-        "og_title": "Ashen Crown | Collectible RPG",
-        "og_description": "First-person relic dungeons, ten-companion raids, territory to rule, and battles where you block what comes flying. Playtest sign-ups open.",
+        "og_title": "Ashen Crown: Dawn of the Empty Throne | Collectible RPG",
+        "og_description": "First-person relic dungeons, ten-companion raids, territory to rule, and battles where you block what comes flying. Play in your browser now; testers wanted.",
         "locale": "en_US", "alt_locale": "ko_KR",
-        "ld_description": "A single-player collectible RPG with real-time party battles, first-person relic dungeons, ten-companion raids and territory management.",
+        "ld_description": "A dark fantasy collectible RPG with real-time party battles, first-person relic dungeons, ten-companion raids, territory management, an arena and player orders.",
         "nav": "Menu", "dialog": "Screenshot",
     },
 }
@@ -80,7 +80,7 @@ ALT_EN = {
 
 # Contact form: values that change per language
 FORM = {
-    "ko": {"_subject": "[Ashen Crown] 외부 시험 신청", "_next": BASE + "thanks/", "언어": "ko"},
+    "ko": {"_subject": "[Ashen Crown] 테스터 신청", "_next": BASE + "thanks/", "언어": "ko"},
     "en": {"_subject": "[Ashen Crown] Playtest application", "_next": BASE + "en/thanks/", "언어": "en"},
 }
 OG_IMAGE = {"ko": ("og.jpg", "애션 크라운 로고와 재가 내리는 성채"), "en": ("og-en.jpg", "Ashen Crown logo over an ash-covered citadel")}
