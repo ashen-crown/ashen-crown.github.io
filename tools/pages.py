@@ -18,7 +18,8 @@ ODDS = {
 
 BASE = "https://ashen-crown.github.io/"
 MAIL = "ashencrown.support@gmail.com"
-UPDATED = "2026-11-19"
+UPDATED = "2026-12-06"  # 개인정보 방침 마지막 수정(12/6 게임 안 계정 삭제 반영, 빌드된 html에서 옮겨 옴)
+STORE_UPDATED = "2026-12-10"  # 게임 main 5a6543c 기준(월간·잿빛 패스 보상 #810·#917)
 
 CSS = """
 :root{--ash:#14110f;--ash-2:#1d1915;--bone:#ece4d6;--dust:#a89c8a;--ember:#e0a24e;--ember-hot:#f0b965;--rule:#3a322a;
@@ -234,7 +235,7 @@ PRIVACY = {
 <h2>3. 보관 기간</h2>
 <div class="tablewrap"><table>
 <tr><th>정보</th><th>보관 기간</th></tr>
-<tr><td>게임 계정과 서버 저장 정보</td><td>계정 삭제를 요청하면 30일 안에 지웁니다.</td></tr>
+<tr><td>게임 계정과 서버 저장 정보</td><td>설정 → 계정 → 계정 삭제를 누르면 서버에서 바로 지우며, 메일로 요청하면 30일 안에 지웁니다.</td></tr>
 <tr><td>세이브 복구용 사본</td><td>최근 7일치만 돌려 가며 보관(지난 것은 자동으로 덮어씀)</td></tr>
 <tr><td>전체 채팅 글</td><td>보낸 뒤 3일이 지나면 자동으로 지움</td></tr>
 <tr><td>기사단 채팅·1:1 대화 글</td><td>보낸 뒤 30일이 지나면 자동으로 지움</td></tr>
@@ -263,7 +264,7 @@ PRIVACY = {
 <p>정보는 게임을 하거나 신청서를 보내거나 홈페이지에 접속할 때 인터넷(암호화 연결)으로 전달됩니다. 해외로 전달되는 것을 원하지 않으면 온라인 기능(서버 저장·채팅·기사단·순위표·결제)을 쓰지 않거나, 신청서 대신 메일로 문의하거나, 방문 통계를 허용하지 않으면 됩니다. 이때 해당 기능은 쓸 수 없습니다.</p>
 
 <h2>5. 지우는 방법</h2>
-<p>전자 파일은 되살릴 수 없는 방법으로 지웁니다. 백업과 복구용 사본은 보관 기간이 지나면 자동으로 덮어씁니다. 게임 계정 삭제는 아래 7번의 메일로 요청해 주세요(게임 안 삭제 단추는 준비 중입니다).</p>
+<p>전자 파일은 되살릴 수 없는 방법으로 지웁니다. 백업과 복구용 사본은 보관 기간이 지나면 자동으로 덮어씁니다. 게임 계정은 게임 안 <strong>설정 → 계정 → 계정 삭제</strong>에서 바로 지울 수 있으며, 아래 7번의 메일로도 삭제를 요청할 수 있습니다.</p>
 
 <h2 id="analytics">6. 쿠키와 이 기기에 저장하는 정보</h2>
 <p>게임은 세이브와 설정을 이 기기(실행 파일 폴더 또는 브라우저 저장소)에도 저장하고, 광고·추적용 쿠키는 쓰지 않습니다. 홈페이지는 처음 방문할 때 방문 통계 쿠키를 써도 되는지 묻습니다. 「허용」을 누른 경우에만 구글 애널리틱스가 작동하고, IP 주소는 줄여서 보냅니다. 「허용 안 함」을 눌러도 홈페이지는 그대로 쓸 수 있습니다.</p>
@@ -332,7 +333,7 @@ PRIVACY = {
 <h2>3. How long we keep it</h2>
 <div class="tablewrap"><table>
 <tr><th>Data</th><th>Retention</th></tr>
-<tr><td>Game account and server data</td><td>Deleted within 30 days of an account deletion request</td></tr>
+<tr><td>Game account and server data</td><td>Deleted immediately via Settings → Account → Delete account in the Game, or within 30 days of an email request</td></tr>
 <tr><td>Save recovery copies</td><td>Rolling 7 days (older copies are overwritten)</td></tr>
 <tr><td>World chat messages</td><td>Deleted automatically 3 days after sending</td></tr>
 <tr><td>Order chat and direct messages</td><td>Deleted automatically 30 days after sending</td></tr>
@@ -361,7 +362,7 @@ PRIVACY = {
 <p>Data is sent over an encrypted internet connection when you play, send the form or visit the site. If you do not want it sent overseas, you can skip online features (server saves, chat, orders, rankings, payment), email us instead of using the form, or decline analytics; those features will then be unavailable.</p>
 
 <h2>5. Deletion</h2>
-<p>Electronic files are deleted so they cannot be recovered. Backups and recovery copies are overwritten when their period ends. To delete your game account, email us (section 7); an in-game delete button is in preparation.</p>
+<p>Electronic files are deleted so they cannot be recovered. Backups and recovery copies are overwritten when their period ends. You can delete your game account immediately in-game via <strong>Settings → Account → Delete account</strong>, or request deletion by email (section 7).</p>
 
 <h2 id="analytics">6. Cookies and data on your device</h2>
 <p>The Game also stores saves and settings on your device (the game folder or browser storage) and uses no advertising or tracking cookies. On your first visit the website asks whether we may use analytics cookies. Google Analytics runs only if you choose Allow, with IP addresses shortened. The site works the same if you decline.</p>
@@ -415,7 +416,7 @@ STORE = {
         description="애션 크라운의 게임 안 유료 상품(왕관석 묶음, 월간 패스 ₩5,500, 잿빛 패스 ₩11,000)의 가격과 구성, 환불 안내입니다.",
         h1="상품 가격 안내",
         body=f"""<p class="lead">「{GAME_KO}」는 무료로 플레이하고, 원하면 게임 안에서 아래 상품을 살 수 있습니다. 확률로 결과가 정해지는 것은 <a href="/odds/">확률 공개표</a>에 모두 적었습니다.</p>
-<p class="meta">기준일 {UPDATED} · 원화(부가세 포함) · 지금은 출시 전이라 판매하지 않으며, 출시 때 바뀌면 이 페이지를 먼저 고칩니다.</p>
+<p class="meta">기준일 {STORE_UPDATED} · 원화(부가세 포함) · 지금은 출시 전이라 판매하지 않으며, 출시 때 바뀌면 이 페이지를 먼저 고칩니다.</p>
 
 <h2>1. 왕관석 (유료 재화)</h2>
 <p>왕관석으로 동료 소환(1회 160 · 10회 1,600)과 장비 소환(1회 100 · 10회 1,000)을 합니다. 무료로 받은 왕관석과 산 왕관석은 확률·천장이 같습니다.</p>
@@ -431,30 +432,30 @@ STORE = {
 </ul>
 
 <h2>2. 월간 패스 · ₩5,500 (30일)</h2>
-<p>사면 바로 왕관석 300개, 그 뒤 30일 동안 매일 접속하면 그날 보상을 받습니다. 왕관석으로는 살 수 없습니다. 사용 중에는 순환 상점 무료 새로고침이 진열 주기마다 한 번 붙습니다.</p>
+<p>사면 바로 왕관석 390개, 그 뒤 30일 동안 매일 접속하면 그날 보상을 받습니다. 왕관석으로는 살 수 없습니다. 사용 중에는 순환 상점 무료 새로고침이 진열 주기마다 한 번 붙습니다.</p>
 <div class="tablewrap"><table>
 <tr><th>30일 합계 (매일 접속했을 때)</th><th>내용</th></tr>
-<tr><td>왕관석</td><td class="num">2,100 (바로 300 + 매일 60)</td></tr>
-<tr><td>봉인된 장비 상자</td><td class="num">3 (7·14·21일차, 등급은 열 때 정해짐: 레어 80% · 유니크 18% · 에픽 2%)</td></tr>
-<tr><td>해방석</td><td class="num">4</td></tr>
-<tr><td>장비 강화석</td><td class="num">60</td></tr>
-<tr><td>축복받은 강화석 · 잿불 연마석</td><td class="num">각 3</td></tr>
-<tr><td>경험치 물약</td><td class="num">15</td></tr>
-<tr><td>골드 · 잿불 결정</td><td class="num">32,680 · 920</td></tr>
+<tr><td>왕관석</td><td class="num">2,730 (바로 390 + 매일 78)</td></tr>
+<tr><td>봉인된 장비 상자</td><td class="num">4 (7·14·21·28일차, 등급은 열 때 정해짐: 레어 80% · 유니크 18% · 에픽 2%)</td></tr>
+<tr><td>해방석</td><td class="num">5</td></tr>
+<tr><td>장비 강화석</td><td class="num">30</td></tr>
+<tr><td>축복받은 강화석 · 잿불 연마석</td><td class="num">각 4</td></tr>
+<tr><td>경험치 물약</td><td class="num">20</td></tr>
+<tr><td>골드 · 잿불 결정</td><td class="num">14,230 · 123</td></tr>
 </table></div>
 <p>하루라도 접속하지 않은 날의 보상은 그날이 지나면 받을 수 없습니다. 이미 사용 중일 때는 다시 살 수 없습니다.</p>
 
 <h2>3. 잿빛 패스 프리미엄 · ₩11,000 (시즌 6주)</h2>
-<p>시즌(42일) 동안 전투·레이드·임무·투기장으로 경험치를 모아 30단계까지 올리며, 단계마다 무료 보상에 더해 프리미엄 보상을 받습니다. 왕관석으로는 열 수 없습니다.</p>
+<p>시즌(42일) 동안 전투·레이드·임무·투기장으로 경험치를 모아 30단계까지 올리며, 단계마다 무료 보상에 더해 프리미엄 보상을 받습니다. 프리미엄을 연 시즌 동안 전투 3배속을 쓸 수 있습니다. 왕관석으로는 열 수 없습니다.</p>
 <div class="tablewrap"><table>
 <tr><th>프리미엄 보상 합계 (30단계)</th><th>내용</th></tr>
-<tr><td>왕관석</td><td class="num">1,200</td></tr>
+<tr><td>왕관석</td><td class="num">2,400</td></tr>
 <tr><td>봉인된 장비 상자</td><td class="num">7 (레어 80% · 유니크 18% · 에픽 2%)</td></tr>
-<tr><td>신화 조각</td><td class="num">20</td></tr>
+<tr><td>신화 조각</td><td class="num">10</td></tr>
 <tr><td>해방석</td><td class="num">7</td></tr>
-<tr><td>장비 강화석 · 경험치 물약</td><td class="num">60 · 24</td></tr>
+<tr><td>장비 강화석 · 경험치 물약</td><td class="num">25 · 24</td></tr>
 <tr><td>축복받은 강화석 · 잿불 연마석</td><td class="num">각 6</td></tr>
-<tr><td>골드 · 잿불 결정</td><td class="num">83,800 · 1,960</td></tr>
+<tr><td>골드 · 잿불 결정</td><td class="num">28,010 · 196</td></tr>
 <tr><td>30단계</td><td>SSR 동료 하나 고르기</td></tr>
 </table></div>
 <p>무료 보상(누구나): 왕관석 150, 봉인된 장비 상자 3, 레어 장비 상자 3, 해방석 3 등. 시즌이 끝나면 받지 않은 단계 보상은 사라집니다.</p>
@@ -472,7 +473,7 @@ STORE = {
         description="Prices and contents of in-game purchases in Ashen Crown: Crown Gem packs, the Monthly Pass (₩5,500) and the Ashen Pass Premium (₩11,000), plus refunds.",
         h1="Prices",
         body=f"""<p class="lead">{GAME_EN} is free to play. These optional purchases are available in the game. Every random outcome is listed on the <a href="/en/odds/">odds page</a>.</p>
-<p class="meta">As of {UPDATED} · Korean won, VAT included · Not on sale yet (pre-release). If prices change at launch, this page is updated first. Prices in other currencies follow Steam's price table.</p>
+<p class="meta">As of {STORE_UPDATED} · Korean won, VAT included · Not on sale yet (pre-release). If prices change at launch, this page is updated first. Prices in other currencies follow Steam's price table.</p>
 
 <h2>1. Crown Gems (premium currency)</h2>
 <p>Crown Gems pay for companion summons (160 per pull, 1,600 for 10) and gear summons (100 per pull, 1,000 for 10). Free and purchased Crown Gems have the same odds and pity.</p>
@@ -488,30 +489,30 @@ STORE = {
 </ul>
 
 <h2>2. Monthly Pass · ₩5,500 (30 days)</h2>
-<p>300 Crown Gems right away, then a reward each day you log in for 30 days. Cannot be bought with Crown Gems. While active, you also get one free shop refresh per rotation.</p>
+<p>390 Crown Gems right away, then a reward each day you log in for 30 days. Cannot be bought with Crown Gems. While active, you also get one free shop refresh per rotation.</p>
 <div class="tablewrap"><table>
 <tr><th>30-day total (logging in every day)</th><th>Amount</th></tr>
-<tr><td>Crown Gems</td><td class="num">2,100 (300 now + 60 a day)</td></tr>
-<tr><td>Sealed Gear Box</td><td class="num">3 (days 7, 14, 21; grade rolled on opening: Rare 80% · Unique 18% · Epic 2%)</td></tr>
-<tr><td>Liberation Stones</td><td class="num">4</td></tr>
-<tr><td>Enhancement Stones</td><td class="num">60</td></tr>
-<tr><td>Blessed Enhancement Stones · Ember Hone Stones</td><td class="num">3 each</td></tr>
-<tr><td>EXP Potions</td><td class="num">15</td></tr>
-<tr><td>Gold · Ember Crystals</td><td class="num">32,680 · 920</td></tr>
+<tr><td>Crown Gems</td><td class="num">2,730 (390 now + 78 a day)</td></tr>
+<tr><td>Sealed Gear Box</td><td class="num">4 (days 7, 14, 21, 28; grade rolled on opening: Rare 80% · Unique 18% · Epic 2%)</td></tr>
+<tr><td>Liberation Stones</td><td class="num">5</td></tr>
+<tr><td>Enhancement Stones</td><td class="num">30</td></tr>
+<tr><td>Blessed Enhancement Stones · Ember Hone Stones</td><td class="num">4 each</td></tr>
+<tr><td>EXP Potions</td><td class="num">20</td></tr>
+<tr><td>Gold · Ember Crystals</td><td class="num">14,230 · 123</td></tr>
 </table></div>
 <p>A day's reward expires if you don't log in that day. You can't buy it again while it is active.</p>
 
 <h2>3. Ashen Pass Premium · ₩11,000 (6-week season)</h2>
-<p>Earn pass XP from battles, raids, missions and the arena over a 42-day season to reach level 30. Premium adds a second reward track. Cannot be unlocked with Crown Gems.</p>
+<p>Earn pass XP from battles, raids, missions and the arena over a 42-day season to reach level 30. Premium adds a second reward track and unlocks 3x battle speed for that season. Cannot be unlocked with Crown Gems.</p>
 <div class="tablewrap"><table>
 <tr><th>Premium total (30 levels)</th><th>Amount</th></tr>
-<tr><td>Crown Gems</td><td class="num">1,200</td></tr>
+<tr><td>Crown Gems</td><td class="num">2,400</td></tr>
 <tr><td>Sealed Gear Box</td><td class="num">7 (Rare 80% · Unique 18% · Epic 2%)</td></tr>
-<tr><td>Mythic Fragments</td><td class="num">20</td></tr>
+<tr><td>Mythic Fragments</td><td class="num">10</td></tr>
 <tr><td>Liberation Stones</td><td class="num">7</td></tr>
-<tr><td>Enhancement Stones · EXP Potions</td><td class="num">60 · 24</td></tr>
+<tr><td>Enhancement Stones · EXP Potions</td><td class="num">25 · 24</td></tr>
 <tr><td>Blessed Enhancement Stones · Ember Hone Stones</td><td class="num">6 each</td></tr>
-<tr><td>Gold · Ember Crystals</td><td class="num">83,800 · 1,960</td></tr>
+<tr><td>Gold · Ember Crystals</td><td class="num">28,010 · 196</td></tr>
 <tr><td>Level 30</td><td>Choose one SSR companion</td></tr>
 </table></div>
 <p>Free track (everyone): 150 Crown Gems, 3 Sealed Gear Boxes, 3 Rare Gear Boxes, 3 Liberation Stones and more. Unclaimed rewards expire when the season ends.</p>
