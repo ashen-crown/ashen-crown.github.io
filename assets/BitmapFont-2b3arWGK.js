@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-CW5ibnNG.js";

@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-DuY48QDl.js";
