@@ -198,7 +198,7 @@ pages.build_all(ROOT)
 
 # sitemap: every page that should appear in search (thank-you and 404 pages stay out)
 today = datetime.date.today().isoformat()
-entries = [("", "1.0"), ("store/", "0.5"), ("odds/", "0.5"), ("privacy/", "0.3")]
+entries = [("", "1.0"), ("store/", "0.5"), ("odds/", "0.5"), ("privacy/", "0.3"), ("terms/", "0.3")]
 urls = []
 for path, prio in entries:
     alts = (f'    <xhtml:link rel="alternate" hreflang="ko" href="{BASE}{path}"/>\n'

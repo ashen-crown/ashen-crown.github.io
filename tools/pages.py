@@ -85,10 +85,10 @@ footer .wrap{display:grid;gap:10px;max-width:1080px}
 """
 
 UI = {
-    "ko": {"home": "홈", "skip": "본문 바로가기", "privacy": "개인정보 처리방침", "faq": "자주 묻는 질문", "apply": "외부 시험 신청",
+    "ko": {"home": "홈", "skip": "본문 바로가기", "privacy": "개인정보 처리방침", "terms": "이용약관", "faq": "자주 묻는 질문", "apply": "외부 시험 신청",
            "relic": "유물 던전", "records": "실제 플레이", "contact": "문의", "reply": "평일 기준 2일 이내 답장",
            "copy": "© 2026 애션크라운 스튜디오(Ashen Crown Studio). All rights reserved.", "foot": "모든 사진은 개발 중인 실제 게임 화면입니다.", "crumbs": "현재 위치", "store": "상품 가격", "odds": "확률 공개", "sitenav": "사이트 안내", "locale": "ko_KR"},
-    "en": {"home": "Home", "skip": "Skip to content", "privacy": "Privacy policy", "faq": "FAQ", "apply": "Playtest sign-up",
+    "en": {"home": "Home", "skip": "Skip to content", "privacy": "Privacy policy", "terms": "Terms of Service", "faq": "FAQ", "apply": "Playtest sign-up",
            "relic": "Relic dungeons", "records": "Play records", "contact": "Contact", "reply": "reply within 2 business days",
            "copy": "© 2026 Ashen Crown Studio. All rights reserved.", "foot": "All images are in-development game footage.", "crumbs": "You are here", "store": "Prices", "odds": "Odds", "sitenav": "Site", "locale": "en_US"},
 }
@@ -173,6 +173,7 @@ def page(lang, slug, title, description, h1, body, *, index=True, crumbs=True, o
     <li><a href="{h}#faq">{u['faq']}</a></li>
     <li><a href="{h}store/">{u['store']}</a></li>
     <li><a href="{h}odds/">{u['odds']}</a></li>
+    <li><a href="{h}terms/">{u['terms']}</a></li>
     <li><a href="{h}privacy/">{u['privacy']}</a></li>
   </ul></nav>
   <span>{u['contact']} · <a href="mailto:{MAIL}">{MAIL}</a> · {u['reply']}</span>
@@ -572,12 +573,106 @@ NOT_FOUND_BODY = """<p class="lead">주소가 바뀌었거나 없는 페이지�
 </div>"""
 
 
+TERMS_UPDATED = "2026-12-11"  # 게임 src/data/legalDocs.ts 이용약관·환불 안내를 Steam·구글 플레이·웹판 모두에 맞게 옮김
+
+TERMS = {
+    "ko": dict(
+        title="이용약관 | Ashen Crown 애션 크라운",
+        description="게임 「애션 크라운: 빈 왕좌의 새벽」의 이용약관과 유료 상품 환불(청약철회) 안내입니다. Steam·구글 플레이·웹판에 함께 적용됩니다.",
+        h1="이용약관",
+        body=f"""<p class="lead">이 약관은 {OPERATOR_KO}(이하 「운영자」)가 제공하는 게임 「{GAME_KO}」({GAME_EN}, 이하 「게임」)의 이용 조건과 절차를 정합니다. Steam판, 구글 플레이판, 웹판에 함께 적용됩니다.</p>
+<p class="meta">시행 {EFFECTIVE_KO} · 마지막 수정 {TERMS_UPDATED}</p>
+
+<h2>1. 계정과 저장</h2>
+<ul>
+<li>게임은 Steam 계정, 구글 계정으로 로그인하거나 손님으로 이용할 수 있습니다.</li>
+<li>진행 기록은 기기와 운영자 서버(Steam판은 Steam 클라우드 포함)에 저장됩니다. 손님 기록은 기기에만 남을 수 있어, 앱을 지우거나 브라우저 기록을 지우면 사라질 수 있습니다.</li>
+<li>계정을 다른 사람에게 넘기거나 팔 수 없습니다.</li>
+<li>계정은 게임 안 설정에서 지우거나 메일로 삭제를 요청할 수 있습니다(<a href="../privacy/">개인정보 처리방침</a> 참고).</li>
+</ul>
+
+<h2>2. 유료 재화와 상품</h2>
+<ul>
+<li>게임 안에서 산 재화와 상품은 결제가 끝나면 바로 지급됩니다.</li>
+<li>상품마다 내용·가격·수량을 구매 화면에 표시합니다. 가격은 <a href="../store/">상품 가격</a>에도 공개합니다.</li>
+<li>확률로 결과가 정해지는 상품은 게임 안 「확률」과 <a href="../odds/">확률 공개</a>에서 확률을 공개합니다.</li>
+<li>웹판에는 결제가 없습니다. 시험(테스트) 기간 기록과 재화는 정식 출시 때 이어지지 않을 수 있으며, 정해지면 미리 알립니다.</li>
+</ul>
+
+<h2>3. 환불(청약철회)</h2>
+<ul>
+<li>구매 후 7일 안에 전혀 쓰지 않은 유료 재화·상품은 청약철회(환불)할 수 있습니다. 왕관석은 무료로 받은 것(덤·첫 구매 덤·보상)부터 먼저 쓰이며, 환불은 구매한 왕관석만 대상으로 합니다.</li>
+<li>이미 쓴 재화(일부 사용 포함), 개봉한 확률형 상품, 받은 즉시 효과가 적용되는 상품은 철회할 수 없습니다. 이런 상품은 구매 화면에 미리 표시합니다.</li>
+<li>법정대리인의 동의 없이 미성년자가 결제한 경우 본인 또는 법정대리인이 취소를 요청할 수 있습니다.</li>
+<li>신청: Steam 결제는 Steam 고객지원, 구글 플레이 결제는 Google Play 환불 요청으로 신청하거나, <a href="mailto:{MAIL}">{MAIL}</a>로 구매 일시·상품명·게임 안 계정 코드를 보내 주세요. 확인 후 3영업일 안에 처리합니다.</li>
+</ul>
+
+<h2>4. 금지 행위</h2>
+<p>세이브 파일·통신 변조, 버그·오류 악용, 비정상 프로그램 사용, 계정 거래, 다른 이용자 사칭, 채팅에서의 욕설·도배·괴롭힘·불법 정보 게시는 금지합니다. 확인되면 해당 재화·상품 회수, 채팅 금지, 이용 제한을 할 수 있습니다.</p>
+
+<h2>5. 서비스 변경과 중단</h2>
+<p>운영자는 게임 내용을 바꾸거나 점검할 수 있습니다. 이용자에게 불리한 변경과 서비스 종료는 최소 30일 전에 게임 안과 이 홈페이지에서 알립니다. 서비스를 끝낼 때 사용하지 않은 유료 재화는 관련 법령에 따라 환불합니다.</p>
+
+<h2>6. 책임과 분쟁</h2>
+<p>운영자의 고의·과실이 없는 기기 고장, 통신 장애, Steam·Google 서비스 장애로 생긴 손해는 책임지지 않습니다. 분쟁은 대한민국 법을 따르며, 먼저 문의 창구로 알려 주시면 성실히 답합니다.</p>
+
+<h2>7. 약관 변경과 문의</h2>
+<p>약관을 바꾸면 시행 7일 전(불리한 변경은 30일 전)에 이 페이지와 게임 안에 알립니다. 문의: {OPERATOR_KO}, <a href="mailto:{MAIL}">{MAIL}</a> (평일 기준 2일 이내 답장)</p>""",
+    ),
+    "en": dict(
+        title="Terms of Service | Ashen Crown",
+        description="Terms of Service and refund (withdrawal) policy for Ashen Crown: Dawn of the Empty Throne, covering the Steam, Google Play and web versions.",
+        h1="Terms of Service",
+        body=f"""<p class="lead">These terms set out the conditions and procedures for using the game {GAME_EN} (the "Game") provided by {OPERATOR_EN} (the "Operator"). They apply to the Steam, Google Play and web versions. If the English and Korean versions differ, the Korean version prevails.</p>
+<p class="meta">{EFFECTIVE_EN} · last updated {TERMS_UPDATED}</p>
+
+<h2>1. Account and saves</h2>
+<ul>
+<li>You can sign in with a Steam or Google account, or play as a guest.</li>
+<li>Progress is saved on your device and on the Operator's server (and Steam Cloud for the Steam version). Guest progress may exist only on your device and can be lost if you uninstall the app or clear browser data.</li>
+<li>You may not transfer or sell your account to anyone else.</li>
+<li>You can delete your account in the in-game Settings or request deletion by email (see the <a href="../privacy/">Privacy policy</a>).</li>
+</ul>
+
+<h2>2. Paid currency and products</h2>
+<ul>
+<li>Currency and products bought in the Game are delivered as soon as payment completes.</li>
+<li>Each product shows its contents, price and quantity on the purchase screen. Prices are also listed under <a href="../store/">Prices</a>.</li>
+<li>Products with random outcomes disclose their odds in the Game and under <a href="../odds/">Odds</a>.</li>
+<li>The web version has no payments. Progress and currency from test periods may not carry over to the official release; we will announce this in advance once decided.</li>
+</ul>
+
+<h2>3. Refunds (withdrawal)</h2>
+<ul>
+<li>Paid currency or products that are completely unused can be withdrawn (refunded) within 7 days of purchase. Free Crown Gems (bonuses, first-purchase bonuses, rewards) are spent first, and refunds apply only to purchased Crown Gems.</li>
+<li>Currency already spent (including partly spent), opened random products and products that take effect immediately cannot be withdrawn. Such products are marked on the purchase screen in advance.</li>
+<li>If a minor pays without a legal guardian's consent, the minor or the guardian may request cancellation.</li>
+<li>How to apply: request a refund through Steam Support for Steam payments or through Google Play for Google Play payments, or email <a href="mailto:{MAIL}">{MAIL}</a> with the purchase date, product name and your in-game account code. We process requests within 3 business days of confirmation.</li>
+</ul>
+
+<h2>4. Prohibited conduct</h2>
+<p>Tampering with save files or network traffic, exploiting bugs or errors, using unauthorized programs, trading accounts, impersonating other users, and abuse, spam, harassment or illegal content in chat are prohibited. If confirmed, the related currency or products may be revoked, chat may be suspended, or your use restricted.</p>
+
+<h2>5. Changes and termination</h2>
+<p>The Operator may change or maintain the Game. Changes unfavorable to users and the end of service will be announced in the Game and on this website at least 30 days in advance. When the service ends, unused paid currency will be refunded as required by law.</p>
+
+<h2>6. Liability and disputes</h2>
+<p>The Operator is not liable for losses caused by device failure, network outages or Steam or Google service outages without the Operator's intent or negligence. Disputes are governed by the laws of the Republic of Korea; please contact us first and we will respond in good faith.</p>
+
+<h2>7. Changes to these terms and contact</h2>
+<p>We announce changes on this page and in the Game 7 days before they take effect (30 days if unfavorable to you). Contact: {OPERATOR_EN}, <a href="mailto:{MAIL}">{MAIL}</a> (reply within 2 business days, Korean time).</p>""",
+    ),
+}
+
+
 def build_all(root):
     out = []
     for lang in ("ko", "en"):
         pre = "" if lang == "ko" else "en/"
         p = PRIVACY[lang]
         out.append((pre + "privacy/index.html", page(lang, "privacy", p["title"], p["description"], p["h1"], p["body"])))
+        tm = TERMS[lang]
+        out.append((pre + "terms/index.html", page(lang, "terms", tm["title"], tm["description"], tm["h1"], tm["body"])))
         st = STORE[lang]
         out.append((pre + "store/index.html", page(lang, "store", st["title"], st["description"], st["h1"], st["body"])))
         out.append((pre + "odds/index.html", page(lang, "odds", ODDS[lang]["title"], ODDS[lang]["description"], ODDS[lang]["h1"], odds.page_body(lang))))
