@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-DuY48QDl.js";
