@@ -1,0 +1,1 @@
+export{WebGPURenderer}from"./lib-CW5ibnNG.js";
