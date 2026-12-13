@@ -1,1 +1,0 @@
-import{r as e}from"./GameContext-CYRXF_ld.js";import{t}from"./monsterIntel-Buy3P4Xl.js";function n(){return e()?.save.bestiary??{}}function r(e){return t(n(),e)}export{r as n,n as t};
