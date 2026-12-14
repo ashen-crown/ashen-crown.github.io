@@ -1,1 +1,0 @@
-var e=[`master`,`bgm`,`sfx`,`voice`];function t(e){let t=e&&typeof e==`object`&&!Array.isArray(e)?e:{},n=e=>{let n=t[e];return typeof n==`number`&&Number.isFinite(n)?Math.max(0,Math.min(1,n)):1};return{master:n(`master`),bgm:n(`bgm`),sfx:n(`sfx`),voice:n(`voice`)}}function n(e){let n=t(e);return n.master*n.voice}export{t as n,n as r,e as t};
