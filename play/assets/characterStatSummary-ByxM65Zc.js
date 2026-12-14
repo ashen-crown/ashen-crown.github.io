@@ -1,1 +1,0 @@
-import{Pi as e,XS as t,zC as n}from"./jsx-runtime-CxZ6r0G9.js";function r(r,i){let a=!!n[r]&&e({defId:r})===`magic`,o=Math.floor((i.atk+i.attributes.magicAtk)*t({equipmentPassives:i.passives})),s=i.def+i.attributes.magicDef;return{magic:a,attackLabel:a?`MATK`:`ATK`,attack:a?o:i.atk,magicDef:s}}export{r as t};

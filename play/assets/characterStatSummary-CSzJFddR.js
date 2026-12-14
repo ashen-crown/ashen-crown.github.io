@@ -1,0 +1,1 @@
+import{DS as e,Wm as t,kk as n}from"./GameContext-IemxZTjb.js";function r(r,i){let a=!!n[r]&&t({defId:r})===`magic`,o=Math.floor((i.atk+i.attributes.magicAtk)*e({equipmentPassives:i.passives})),s=i.def+i.attributes.magicDef;return{magic:a,attackLabel:a?`MATK`:`ATK`,attack:a?o:i.atk,magicDef:s}}export{r as t};
