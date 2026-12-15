@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-DdN85DNi.js";
