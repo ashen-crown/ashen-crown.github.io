@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-RJ8dBlpo.js";
