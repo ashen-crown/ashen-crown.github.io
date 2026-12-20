@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-CFmk9m4S.js";

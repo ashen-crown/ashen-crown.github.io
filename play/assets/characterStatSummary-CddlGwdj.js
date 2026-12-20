@@ -1,1 +1,0 @@
-import{j as e}from"./relicSecretFlags-CEUiFuzL.js";import{Qm as t,qS as n}from"./GameContext-BUZ15G4e.js";function r(r,i){let a=!!e[r]&&t({defId:r})===`magic`,o=Math.floor((i.atk+i.attributes.magicAtk)*n({equipmentPassives:i.passives})),s=i.def+i.attributes.magicDef;return{magic:a,attackLabel:a?`MATK`:`ATK`,attack:a?o:i.atk,magicDef:s}}export{r as t};
