@@ -1,0 +1,1 @@
+var e=(e,t)=>`secret:${[e,t].sort().join(`-`)}`;export{e as t};
