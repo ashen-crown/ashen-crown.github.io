@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-9UMeQ4Y2.js";

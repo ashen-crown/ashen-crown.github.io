@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-9UMeQ4Y2.js";
