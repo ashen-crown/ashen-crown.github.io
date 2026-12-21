@@ -1,0 +1,1 @@
+var e=1200;function t(e,t){if(t===`short`)return e.summonFx===`short`?e:{...e,summonFx:`short`};if(!Object.prototype.hasOwnProperty.call(e,`summonFx`))return e;let n={...e};return delete n.summonFx,n}function n(e,t){return!t.length||t.some(e=>e.rarity===`UR`&&e.isNew)?!1:e.summonFx===`short`}export{n,t as r,e as t};
