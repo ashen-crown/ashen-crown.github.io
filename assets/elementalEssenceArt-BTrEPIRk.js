@@ -1,1 +1,0 @@
-import{qS as e}from"./characterSignatureActions-4kVfDyVx.js";var t=e=>`/items/essence/${e}.webp`;function n(n){let r=e.find(e=>e[0]===n||e[1]===n);return r?t(r[0]):null}var r=e=>`/ui/elemental-pacts-g124/${e}.webp`;export{t as n,r,n as t};

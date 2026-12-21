@@ -1,1 +1,0 @@
-function e(){return!1}function t(){return!1}var n=null;function r(){return n===null?n=!1:n}function i(){return!1}export{r as i,t as n,e as r,i as t};
