@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-CgTqQ-K5.js";
