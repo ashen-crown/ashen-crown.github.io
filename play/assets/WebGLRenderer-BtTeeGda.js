@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-FMUpHjG7.js";
