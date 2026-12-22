@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-C8kAOJsT.js";
