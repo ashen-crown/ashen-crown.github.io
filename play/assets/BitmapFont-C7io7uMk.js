@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-NBT_7cAv.js";
