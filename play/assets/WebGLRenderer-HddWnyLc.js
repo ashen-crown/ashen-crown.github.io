@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-DiqZ8G_B.js";
