@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-NBT_7cAv.js";
