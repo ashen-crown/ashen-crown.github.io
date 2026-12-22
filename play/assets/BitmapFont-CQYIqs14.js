@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-Gvpcrj6w.js";

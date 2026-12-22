@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-Gvpcrj6w.js";
