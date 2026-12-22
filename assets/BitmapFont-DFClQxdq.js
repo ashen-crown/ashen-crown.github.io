@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-DV2EGKyC.js";
