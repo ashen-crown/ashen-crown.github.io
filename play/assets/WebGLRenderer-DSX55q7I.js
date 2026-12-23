@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-NxC-l46_.js";
