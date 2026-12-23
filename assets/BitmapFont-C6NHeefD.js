@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-Biwg7ysC.js";
