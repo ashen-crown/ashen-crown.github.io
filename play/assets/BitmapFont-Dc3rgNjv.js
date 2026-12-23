@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-NxC-l46_.js";
