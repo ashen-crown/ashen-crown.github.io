@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-DiNvUhU9.js";
