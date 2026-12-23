@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-Biwg7ysC.js";
