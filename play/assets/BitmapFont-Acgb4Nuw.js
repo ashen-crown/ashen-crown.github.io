@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-DAoqtTK1.js";
