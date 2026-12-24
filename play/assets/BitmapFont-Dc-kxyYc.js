@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-COHGo13y.js";
