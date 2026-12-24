@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-KP1aXvG3.js";
