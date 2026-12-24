@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-DUR2VfMM.js";
