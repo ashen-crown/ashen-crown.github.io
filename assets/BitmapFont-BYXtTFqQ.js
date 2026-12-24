@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-KP1aXvG3.js";
