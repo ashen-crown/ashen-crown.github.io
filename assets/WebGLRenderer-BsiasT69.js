@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-KP1aXvG3.js";
