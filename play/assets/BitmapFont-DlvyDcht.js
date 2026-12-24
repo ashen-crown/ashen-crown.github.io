@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-DC31J3CE.js";
