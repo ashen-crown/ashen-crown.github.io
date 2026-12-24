@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-UStK7HX4.js";
