@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-COVEDb9X.js";
