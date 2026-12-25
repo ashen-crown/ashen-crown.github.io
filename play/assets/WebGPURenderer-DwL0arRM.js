@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-DYB1pPgz.js";
