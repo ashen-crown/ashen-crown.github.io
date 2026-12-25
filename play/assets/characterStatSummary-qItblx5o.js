@@ -1,0 +1,1 @@
+import{t as e}from"./characters-nnKywO3M.js";import{jo as t,lT as n}from"./sanctuaryBloodRules-D_uq1se8.js";function r(r,i){let a=!!e[r]&&t({defId:r})===`magic`,o=Math.floor((i.atk+i.attributes.magicAtk)*n({equipmentPassives:i.passives})),s=i.def+i.attributes.magicDef;return{magic:a,attackLabel:a?`MATK`:`ATK`,attack:a?o:i.atk,magicDef:s}}export{r as t};
