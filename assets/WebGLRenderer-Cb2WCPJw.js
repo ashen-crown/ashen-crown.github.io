@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-BCm7XclA.js";
