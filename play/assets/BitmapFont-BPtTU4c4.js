@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-CWEak6Vg.js";
