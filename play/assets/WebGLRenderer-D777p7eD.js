@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-C0w53FRW.js";
