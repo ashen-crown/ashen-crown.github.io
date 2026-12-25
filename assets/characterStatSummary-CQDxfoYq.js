@@ -1,1 +1,0 @@
-import{t as e}from"./characters-nnKywO3M.js";import{eu as t,oO as n}from"./relicRun-Cbr5hewI.js";function r(r,i){let a=!!e[r]&&t({defId:r})===`magic`,o=Math.floor((i.atk+i.attributes.magicAtk)*n({equipmentPassives:i.passives})),s=i.def+i.attributes.magicDef;return{magic:a,attackLabel:a?`MATK`:`ATK`,attack:a?o:i.atk,magicDef:s}}export{r as t};
