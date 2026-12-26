@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-Bmvq_ijZ.js";
