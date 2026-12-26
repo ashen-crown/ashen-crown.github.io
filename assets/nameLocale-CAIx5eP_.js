@@ -1,0 +1,1 @@
+import{Qr as e,Xr as t,ei as n,ii as r}from"./items-CJMKI8Wv.js";function i(i){if(!i)return i??``;let a=e();if(a===`ko`)return i;let o=a===`ja`?n():void 0,s=t();return o?.SKILL_NAMES_JA[i]??o?.stageNameJa(i)??s?.SKILL_NAMES_EN[i]??s?.stageNameEn(i)??r(i)}export{i as t};
