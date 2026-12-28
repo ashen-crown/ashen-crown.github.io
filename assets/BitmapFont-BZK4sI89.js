@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-ScV07Rjl.js";
