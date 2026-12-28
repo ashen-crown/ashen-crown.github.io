@@ -1,0 +1,1 @@
+import{aj as e,lj as t,pj as n,sj as r}from"./serverClient-BVmpoo4O.js";function i(i){if(!i)return i??``;let a=r();if(a===`ko`)return i;let o=a===`ja`?t():void 0,s=e();return o?.SKILL_NAMES_JA[i]??o?.stageNameJa(i)??s?.SKILL_NAMES_EN[i]??s?.stageNameEn(i)??n(i)}export{i as t};

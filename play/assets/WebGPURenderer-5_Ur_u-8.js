@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-ScV07Rjl.js";
