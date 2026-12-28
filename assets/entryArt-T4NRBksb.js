@@ -1,0 +1,1 @@
+var e;function t(t){let n=new Promise(r=>{t.addEventListener(`abort`,()=>{e===n&&(e=void 0),r()},{once:!0})});e=n}function n(){return e}var r=`/ui/title/gate/b-standard.webp`,i=`/ui/title/gate/b-stone.webp`,a=`/ui/title/gate/a-dawn.webp`,o=`/ui/title/gate/a-valley.webp`,s=`/ui/title/gate/a-ink.webp`;export{o as a,i,r as n,n as o,s as r,t as s,a as t};

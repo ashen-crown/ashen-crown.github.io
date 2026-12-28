@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-ScV07Rjl.js";
