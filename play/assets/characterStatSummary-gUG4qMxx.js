@@ -1,1 +1,0 @@
-import{Vp as e,XE as t,iI as n}from"./serverClient-BVmpoo4O.js";function r(r,i){let a=!!n[r]&&e({defId:r})===`magic`,o=Math.floor((i.atk+i.attributes.magicAtk)*t({equipmentPassives:i.passives})),s=i.def+i.attributes.magicDef;return{magic:a,attackLabel:a?`MATK`:`ATK`,attack:a?o:i.atk,magicDef:s}}export{r as t};
