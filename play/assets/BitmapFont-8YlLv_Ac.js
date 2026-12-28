@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-mf_cD7yH.js";
