@@ -1,0 +1,1 @@
+export{WebGPURenderer}from"./lib-Dlqg_ek5.js";

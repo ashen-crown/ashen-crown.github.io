@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-Bsvk4big.js";
