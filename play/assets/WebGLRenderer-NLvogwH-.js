@@ -1,0 +1,1 @@
+export{WebGLRenderer}from"./lib-Bsvk4big.js";
