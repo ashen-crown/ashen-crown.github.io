@@ -1,1 +1,0 @@
-export{BitmapFont}from"./lib-Dlqg_ek5.js";

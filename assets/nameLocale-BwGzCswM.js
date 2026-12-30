@@ -1,0 +1,1 @@
+import{Cj as e,_j as t,hj as n,yj as r}from"./serverClient-CgKOtlTF.js";function i(i){if(!i)return i??``;let a=t();if(a===`ko`)return i;let o=a===`ja`?r():void 0,s=n();return o?.SKILL_NAMES_JA[i]??o?.stageNameJa(i)??s?.SKILL_NAMES_EN[i]??s?.stageNameEn(i)??e(i)}export{i as t};
