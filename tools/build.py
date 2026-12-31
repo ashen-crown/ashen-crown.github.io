@@ -44,7 +44,7 @@ ALT_EN = {
     "대장간 화면: 대장장이 볼드린, 강화할 동료, 에픽 무기가 끼워진 장비 칸": "Forge screen: Boldrin the smith, companions to upgrade, and an equipped Epic weapon",
     "로비 화면: 안내인 미라와 다음 여정, 요일 던전, 주간 보스, 결전 레이드, 유물 던전, 투기장 메뉴": "Lobby: guide Mira, the next journey, weekday dungeons, weekly boss, raid, relic dungeon and arena",
     "자동 공방: 수호자 「막기!」 직후 동료가 「연계!」로 이어 공격": "Auto-Clash: Guardian Block! flows straight into an ally Chain!",
-    "힘겨루기: 정예의 「막아냄!」과 아군 반격 일격·보호막 격돌": "Stat Clash: Elite Parry! meets our counter-strike and barrier",
+    "힘겨루기: 정예가 우리 공격을 막아내는 순간": "Stat Clash: an elite parries our strike",
     "단추 없이 보기 편한 전장: 보호막과 연계를 주고받는 5인 공방": "Button-free view: 5 companions trading shields and linked strikes",
     "사막 모래 벌레 전투": "Battle against a desert sandworm",
     "소환 화면: 왼쪽에 큰 동료 원화, 오른쪽에 이번 픽업 목록": "Summon screen: featured companion art on the left, rate-up list on the right",
