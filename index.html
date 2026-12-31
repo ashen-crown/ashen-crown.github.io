@@ -295,6 +295,17 @@
 
     <div class="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28 lg:py-32">
       <div class="max-w-2xl">
+        <div class="mb-3">
+          <a href="#playtest" data-track="hero_gplay_soon" class="group inline-flex max-w-full flex-wrap items-center gap-x-2.5 gap-y-1 rounded-lg border border-[#e0c28e]/50 bg-gradient-to-r from-[#9e3a32]/30 via-[#1b1714]/95 to-[#14110f]/95 px-3.5 py-2 text-xs shadow-lg transition hover:border-[#e0c28e]">
+            <span class="inline-flex items-center gap-1.5 font-semibold tracking-wide text-[#f7e2b8]">
+              <span class="h-2 w-2 rounded-full bg-[#e0c28e] shadow-[0_0_8px_#e0c28e]"></span>
+              <span id="gplay-banner-tag">Google Play 곧 출시</span>
+            </span>
+            <span id="gplay-banner-text" class="text-[#dcd2c4]">출시 승인 완료 · 마지막 점검 중</span>
+            <span id="gplay-banner-cta" class="font-semibold text-[#e0c28e] underline decoration-[#e0c28e]/60 underline-offset-2 group-hover:text-white">소식 받기 →</span>
+          </a>
+        </div>
+
         <div class="mb-4 inline-flex flex-wrap items-center gap-2 rounded-full border border-[#c8a56a]/35 bg-[#14110f]/85 px-3.5 py-1 text-xs font-medium text-[#e0c28e]">
           <span class="h-1.5 w-1.5 rounded-full bg-[#d4574c]"></span>
           <span id="hero-badge">공개 웹 빌드 운영 중 · S1 무광 UI &amp; 아트 대규모 개편 반영</span>
@@ -500,7 +511,7 @@
           <div class="font-display text-xs font-semibold uppercase tracking-[0.2em] text-[#c8a56a]">PLAYTEST &amp; FEEDBACK</div>
           <h2 id="test-heading" class="mt-1 font-display text-2xl font-bold text-[#f7f1e8] sm:text-3xl">외부 테스트 · 출시 알림 신청</h2>
           <p id="test-desc" class="mt-3 text-sm leading-relaxed text-[#cfc6b8]">
-            지금 공개 웹판에서 바로 플레이해 보실 수 있으며, Google Play 비공개 테스트 및 Steam 출시 소식을 가장 먼저 받아보실 분을 모집하고 있습니다.
+            지금 공개 웹판에서 바로 플레이해 보실 수 있으며, 출시 승인을 마친 Google Play(곧 출시)와 Steam 출시 소식을 가장 먼저 받아보실 분을 모집하고 있습니다.
           </p>
 
           <div class="mt-6 space-y-3 text-xs text-[#a69d91]">
@@ -538,8 +549,8 @@
             <div>
               <label for="input-platform" id="lbl-platform" class="mb-1.5 block text-xs font-medium text-[#d6cdc0]">희망 플레이 플랫폼</label>
               <select id="input-platform" name="참여방법" class="w-full rounded-md border border-[#c8a56a]/25 bg-[#0e0c0b] px-3.5 py-2.5 text-sm text-[#f7f1e8] focus:border-[#c8a56a] focus:outline-none">
-                <option value="웹 + Android">웹 체험 + Android (Google Play)</option>
-                <option value="Android 비공개 테스트">Android (Google Play 비공개 테스트)</option>
+                <option value="웹 + Android">웹 + Android (Google Play 곧 출시)</option>
+                <option value="Android 출시 알림">Android (Google Play 출시 알림)</option>
                 <option value="PC (Steam)">PC (Steam 앞서 해보기)</option>
                 <option value="모두 관심 있음">모두 관심 있음 / All Platforms</option>
               </select>
@@ -560,7 +571,7 @@
 
           <div class="flex flex-wrap items-center gap-3 pt-1">
             <button type="submit" id="submit-btn" class="btn-primary rounded-md px-6 py-2.5 text-sm font-semibold">
-              외부 테스트 신청하기
+              출시 알림 · 테스트 신청하기
             </button>
             <span id="form-status" class="text-xs text-[#e0c28e]"></span>
           </div>
@@ -622,6 +633,9 @@
         navPlaytest: "테스트 신청",
         navFaq: "FAQ",
         navPlayBtn: "웹 플레이",
+        gplayBannerTag: "Google Play 곧 출시",
+        gplayBannerText: "출시 승인 완료 · 마지막 점검 중",
+        gplayBannerCta: "소식 받기 →",
         heroBadge: "공개 웹 빌드 운영 중 · S1 무광 UI & 아트 대규모 개편 반영",
         heroTitleMain: "애션 크라운",
         heroTitleSub: "빈 왕좌의 새벽",
@@ -744,24 +758,30 @@
         roadmapHeading: "웹 공개 체험에서 모바일·PC 출시까지",
         roadmap: [
           { step: "PHASE 01 · NOW", title: "공개 웹 빌드 체험", status: "플레이 가능", desc: "브라우저에서 별도 설치 없이 최신 공개 웹 빌드의 S1 UI와 전투·성소 콘텐츠를 바로 체험할 수 있습니다." },
-          { step: "PHASE 02 · NEXT", title: "Google Play (Android)", status: "출시 준비 중", desc: "모바일 가로 화면 최적화와 구글 로그인 연동을 마치고 Google Play Console 비공개 테스트 및 정식 등록을 준비합니다." },
+          { step: "PHASE 02 · NEXT", title: "Google Play (Android)", status: "곧 출시", desc: "Google Play 프로덕션 출시 승인을 마치고 내부 테스트로 마지막 점검을 진행 중입니다. 아래 양식에서 출시 알림을 신청해 두실 수 있습니다." },
           { step: "PHASE 03 · PC", title: "Steam 앞서 해보기", status: "개발 진행 중", desc: "PC 전용 해상도·단축키 지원과 확장 시나리오를 담아 Steam 앞서 해보기로 출시할 예정입니다." }
         ],
         testHeading: "외부 테스트 · 출시 알림 신청",
-        testDesc: "지금 공개 웹판에서 바로 플레이해 보실 수 있으며, Google Play 비공개 테스트 및 Steam 출시 소식을 가장 먼저 받아보실 분을 모집하고 있습니다.",
+        testDesc: "지금 공개 웹판에서 바로 플레이해 보실 수 있으며, 출시 승인을 마친 Google Play(곧 출시)와 Steam 출시 소식을 가장 먼저 받아보실 분을 모집하고 있습니다.",
         testReplyInfo: "평일 기준 2일 이내 답장 (주말·공휴일은 다음 평일)",
         copyBtn: "복사",
         lblNick: "닉네임",
         lblEmail: "답장받을 이메일",
         lblPlatform: "희망 플레이 플랫폼",
+        platformOpts: [
+          "웹 + Android (Google Play 곧 출시)",
+          "Android (Google Play 출시 알림)",
+          "PC (Steam 앞서 해보기)",
+          "모두 관심 있음 / All Platforms"
+        ],
         lblGenre: "즐겨 하는 장르 (선택)",
         lblConsent: "외부 테스트 및 출시 안내를 위해 입력한 정보를 수집하는 데 동의합니다. 안내 종료 후 파기됩니다.",
-        submitBtn: "외부 테스트 신청하기",
+        submitBtn: "출시 알림 · 테스트 신청하기",
         faqHeading: "자주 묻는 질문",
         faqs: [
           { q: "무료로 플레이할 수 있나요?", aHtml: '네, 무료 플레이(F2P)입니다. 유료 재화 「왕관석」은 게임 내 임무·출석·업적으로도 꾸준히 모을 수 있으며, 가격은 <a href="/store/" class="text-[#e0c28e] underline">상품 가격</a>, 소환·강화 확률과 천장은 <a href="/odds/" class="text-[#e0c28e] underline">확률 공개표</a>와 게임 안에 투명하게 공개합니다.' },
           { q: "혼자 하는 게임인가요? 멀티플레이가 있나요?", a: "솔로 플레이 중심의 수집형 RPG입니다. 10인 레이드도 모두 내가 키운 동료로 출전하며, 다른 플레이어의 방어 팀과 겨루는 비동기 투기장을 준비 중입니다." },
-          { q: "모바일과 PC 중 어디서 먼저 나오나요?", a: "현재 최신 공개 웹 빌드를 바로 체험하실 수 있으며, Google Play(Android) 등록과 Steam(PC) 앞서 해보기를 순차적으로 준비하고 있습니다." },
+          { q: "Google Play와 PC(Steam)는 언제 출시되나요?", aHtml: '현재 최신 공개 웹 빌드를 바로 체험하실 수 있습니다. Google Play(Android)는 프로덕션 출시 승인을 마치고 마지막 내부 점검 중으로 곧 출시되며(정확한 출시일은 미정), 이어서 Steam(PC) 앞서 해보기를 준비하고 있습니다. <a href="#playtest" class="text-[#e0c28e] underline">출시 알림 신청</a>을 남겨 주시면 공개 소식을 이메일로 안내해 드립니다.' },
           { q: "어떤 언어를 지원하나요?", a: "한국어와 영어를 정식 지원합니다." },
           { q: "문의나 버그 제보는 어디로 보내면 되나요?", a: "ashencrown.support@gmail.com으로 보내주시면 평일 기준 2일 이내에 답변드립니다." }
         ],
@@ -790,6 +810,9 @@
         navPlaytest: "Playtest",
         navFaq: "FAQ",
         navPlayBtn: "Play Web",
+        gplayBannerTag: "Google Play Coming Soon",
+        gplayBannerText: "Launch approved · Final checks underway",
+        gplayBannerCta: "Get notified →",
         heroBadge: "Public Web Build Live · S1 Matte UI & Art Overhaul",
         heroTitleMain: "ASHEN CROWN",
         heroTitleSub: "Dawn of the Empty Throne",
@@ -912,24 +935,30 @@
         roadmapHeading: "From Live Web Playtest to Mobile & PC",
         roadmap: [
           { step: "PHASE 01 · NOW", title: "Public Web Playtest", status: "Live Now", desc: "Play the latest public web build directly in your browser with the new S1 Matte UI, combat, and sanctuary dungeons." },
-          { step: "PHASE 02 · NEXT", title: "Google Play (Android)", status: "Preparing", desc: "Finalizing mobile landscape UX and Google sign-in for closed testing and launch on Google Play Console." },
+          { step: "PHASE 02 · NEXT", title: "Google Play (Android)", status: "Coming Soon", desc: "Approved for Google Play production release and undergoing final internal checks. Sign up below to get notified when we launch." },
           { step: "PHASE 03 · PC", title: "Steam Early Access", status: "In Development", desc: "Coming to PC on Steam with desktop controls, expanded story acts, and full high-resolution presentation." }
         ],
         testHeading: "Playtest & Launch Alerts",
-        testDesc: "Play the web build right now, and sign up to get early invites for Google Play closed testing and Steam Early Access updates.",
+        testDesc: "Play the web build right now, and sign up to get launch alerts for Google Play (approved, coming soon) and Steam Early Access updates.",
         testReplyInfo: "Replies within 2 business days (weekends/holidays next business day)",
         copyBtn: "Copy",
         lblNick: "Nickname",
         lblEmail: "Email Address",
         lblPlatform: "Preferred Platform",
+        platformOpts: [
+          "Web + Android (Google Play Soon)",
+          "Android (Google Play Launch Alert)",
+          "PC (Steam Early Access)",
+          "Interested in All Platforms"
+        ],
         lblGenre: "Favorite Genres (Optional)",
         lblConsent: "I agree to share this info for playtest and launch notifications. Data is deleted after testing concludes.",
-        submitBtn: "Submit Playtest Sign-up",
+        submitBtn: "Sign Up for Launch Alerts",
         faqHeading: "Frequently Asked Questions",
         faqs: [
           { q: "Is Ashen Crown free to play?", aHtml: 'Yes. Crown Gems can be earned steadily through missions, log-ins, and achievements. See <a href="/en/store/" class="text-[#e0c28e] underline">Store Prices</a> and the full <a href="/en/odds/" class="text-[#e0c28e] underline">Probability Disclosure</a>.' },
           { q: "Is it a solo game or online co-op?", a: "It is a solo collectible RPG—even 10-hero raids use companions you raised yourself. Asynchronous Arena battles against other players' defense teams are in development." },
-          { q: "Which platforms launch first?", a: "The live public web build is playable today, followed by Google Play (Android) and Steam (PC) Early Access." },
+          { q: "When does it launch on Google Play and Steam?", aHtml: 'The live public web build is playable right now. Google Play (Android) has been approved for production release and is in final internal testing—launching soon (exact date TBD)—followed by Steam (PC) Early Access. <a href="#playtest" class="text-[#e0c28e] underline">Sign up for launch alerts</a> to get notified by email.' },
           { q: "Which languages are supported?", a: "Full Korean and English support." },
           { q: "How can I send feedback or bug reports?", a: "Email us at ashencrown.support@gmail.com and we will respond within 2 business days." }
         ],
@@ -1042,11 +1071,11 @@
       `).join("");
 
       document.getElementById("roadmap-grid").innerHTML = c.roadmap.map((r, i) => `
-        <div class="matte-card flex flex-col justify-between rounded-lg p-5 ${i === 0 ? 'border-[#c8a56a]/55' : ''}">
+        <div class="matte-card flex flex-col justify-between rounded-lg p-5 ${i === 0 || i === 1 ? 'border-[#c8a56a]/55' : ''}">
           <div>
             <div class="flex items-center justify-between gap-2">
               <span class="font-display text-[11px] font-semibold tracking-wider text-[#c8a56a]">${r.step}</span>
-              <span class="rounded px-2 py-0.5 text-[11px] font-semibold ${i === 0 ? 'bg-[#9e3a32]/30 text-[#f2a8a1] border border-[#9e3a32]/50' : 'bg-[#1f1c19] text-[#a69d91] border border-[#c8a56a]/20'}">${r.status}</span>
+              <span class="rounded px-2 py-0.5 text-[11px] font-semibold ${i === 0 ? 'bg-[#9e3a32]/30 text-[#f2a8a1] border border-[#9e3a32]/50' : i === 1 ? 'bg-[#c8a56a]/20 text-[#f7e2b8] border border-[#e0c28e]/50' : 'bg-[#1f1c19] text-[#a69d91] border border-[#c8a56a]/20'}">${r.status}</span>
             </div>
             <h3 class="mt-2.5 font-display text-lg font-bold text-[#f7f1e8]">${r.title}</h3>
             <p class="mt-2 text-xs leading-relaxed text-[#cfc6b8]">${r.desc}</p>
@@ -1091,6 +1120,20 @@
         const key = el.dataset.i18n;
         if (c[key]) el.textContent = c[key];
       });
+
+      const gTag = document.getElementById("gplay-banner-tag");
+      const gText = document.getElementById("gplay-banner-text");
+      const gCta = document.getElementById("gplay-banner-cta");
+      if (gTag) gTag.textContent = c.gplayBannerTag;
+      if (gText) gText.textContent = c.gplayBannerText;
+      if (gCta) gCta.textContent = c.gplayBannerCta;
+
+      const platSel = document.getElementById("input-platform");
+      if (platSel && c.platformOpts) {
+        Array.from(platSel.options).forEach((opt, idx) => {
+          if (c.platformOpts[idx]) opt.textContent = c.platformOpts[idx];
+        });
+      }
 
       document.getElementById("hero-badge").textContent = c.heroBadge;
       document.getElementById("hero-title-main").textContent = c.heroTitleMain;
