@@ -1,1 +1,0 @@
-export{WebGLRenderer}from"./lib-K1q2AUbI.js";

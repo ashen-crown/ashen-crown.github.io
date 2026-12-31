@@ -1,0 +1,1 @@
+import{Fj as e,Lj as t,Uj as n,zj as r}from"./serverClient-00TU_tmC.js";function i(i){if(!i)return i??``;let a=t();if(a===`ko`)return i;let o=a===`ja`?r():void 0,s=e();return o?.SKILL_NAMES_JA[i]??o?.stageNameJa(i)??s?.SKILL_NAMES_EN[i]??s?.stageNameEn(i)??n(i)}export{i as t};
