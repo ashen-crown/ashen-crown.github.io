@@ -1,0 +1,1 @@
+import{Jj as e,Kj as t,Xj as n,eM as r}from"./serverClient-B3TcXURc.js";function i(i){if(!i)return i??``;let a=e();if(a===`ko`)return i;let o=a===`ja`?n():void 0,s=t();return o?.SKILL_NAMES_JA[i]??o?.stageNameJa(i)??s?.SKILL_NAMES_EN[i]??s?.stageNameEn(i)??r(i)}export{i as t};
