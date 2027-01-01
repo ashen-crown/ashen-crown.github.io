@@ -18,8 +18,8 @@ ODDS = {
 
 BASE = "https://ashen-crown.github.io/"
 MAIL = "ashencrown.support@gmail.com"
-UPDATED = "2026-12-06"  # 개인정보 방침 마지막 수정(12/6 게임 안 계정 삭제 반영, 빌드된 html에서 옮겨 옴)
-STORE_UPDATED = "2026-12-10"  # 게임 main 5a6543c 기준(월간·잿빛 패스 보상 #810·#917)
+UPDATED = "2027-01-01"  # 개인정보 방침 마지막 수정(1/1 안드로이드 앱 구글 로그인·Google Play 결제·앱 밖 계정 삭제 안내 추가, 초안)
+STORE_UPDATED = "2027-01-01"  # 게임 main 5a6543c 기준(월간·잿빛 패스 보상 #810·#917)
 
 CSS = """
 :root{--ash:#14110f;--ash-2:#1d1915;--bone:#ece4d6;--dust:#a89c8a;--ember:#e0a24e;--ember-hot:#f0b965;--rule:#3a322a;
@@ -205,16 +205,16 @@ PRIVACY = {
 <div class="tablewrap"><table>
 <tr><th>언제</th><th>받는 정보</th><th>이유</th></tr>
 <tr><td>로그인 (Steam판)</td><td>Steam 계정 번호(SteamID), Steam 닉네임</td><td>내 계정 확인, 진행 저장과 복구</td></tr>
-<tr><td>로그인 (웹판 구글 로그인)</td><td>구글 로그인 계정 번호(Firebase 사용자 번호). 구글 메일 주소·이름·프로필 사진은 Google의 로그인 서비스(Firebase 인증)에 보관되고, 게임 서버에는 저장하지 않습니다.</td><td>내 계정 확인, 진행 저장과 복구</td></tr>
+<tr><td>로그인 (웹판·안드로이드 앱 구글 로그인)</td><td>구글 로그인 계정 번호(Firebase 사용자 번호). 안드로이드 앱에서는 기기에 등록된 구글 계정 중 고른 계정으로 로그인합니다. 구글 메일 주소·이름·프로필 사진은 Google의 로그인 서비스(Firebase 인증)에 보관되고, 게임 서버에는 저장하지 않습니다.</td><td>내 계정 확인, 진행 저장과 복구</td></tr>
 <tr><td>서버 저장</td><td>게임 진행 기록(세이브), 세이브 복구용 사본, 게임 안 이름, 구매·지급 기록, 무료 왕관석 지급 기록, 접속 기록(접속 시각·게임 버전), 오류 기록</td><td>진행 저장과 복구, 구매 지급 확인과 환불, 부정 이용 방지, 오류 수정</td></tr>
 <tr><td>채팅 (전체·기사단·1:1)</td><td>보낸 글, 채팅 이름, 공개 ID(계정을 거꾸로 찾을 수 없는 번호), 보낸 시각, 도배·금칙어 판정 기록, 채팅 금지 기록, 1:1 대화 상대 목록과 1:1 받기 설정</td><td>채팅 전달, 욕설·도배·괴롭힘 막기</td></tr>
 <tr><td>신고·차단</td><td>신고한 글과 그 내용, 신고 이유, 신고한 사람·신고된 사람의 공개 ID와 이름, 내 차단 목록</td><td>신고 확인과 조치, 차단한 사람의 글 숨기기</td></tr>
 <tr><td>기사단</td><td>기사단 이름·문장, 단원 명부(공개 ID·이름·역할), 가입·탈퇴 시각</td><td>기사단 운영, 기사단 채팅 방 정하기</td></tr>
 <tr><td>투기장 순위표</td><td>게임 안 이름, 점수, 방어 팀</td><td>순위표와 대전 상대 찾기</td></tr>
 <tr><td>설문·버그 제보</td><td>보내 주신 내용, 게임 버전과 기기 정보</td><td>게임 개선, 오류 수정</td></tr>
-<tr><td>결제</td><td>주문 번호, 상품, 금액, 결제 시각, 결제 상태</td><td>구매 지급 확인, 중복 지급·환불 처리</td></tr>
+<tr><td>결제</td><td>주문 번호, 상품, 금액, 결제 시각, 결제 상태. Google Play 결제는 구매 확인 번호(구매 토큰)와 Google 주문 번호도 받습니다.</td><td>구매 지급 확인, 중복 지급·환불 처리</td></tr>
 </table></div>
-<p>결제 카드·계좌 정보는 Valve(Steam)나 앱 마켓이 처리하며 운영자는 받지 않습니다. 실명·전화번호·주민등록번호는 받지 않습니다.</p>
+<p>결제 카드·계좌 정보는 Valve(Steam)나 Google Play 같은 앱 마켓이 처리하며 운영자는 받지 않습니다. 실명·전화번호·주민등록번호는 받지 않습니다.</p>
 <h3>홈페이지</h3>
 <div class="tablewrap"><table>
 <tr><th>언제</th><th>받는 정보</th><th>이유</th></tr>
@@ -255,6 +255,7 @@ PRIVACY = {
 <div class="tablewrap"><table>
 <tr><th>서비스 (회사, 국가)</th><th>맡기는 일</th><th>전달되는 정보</th><th>보관 기간</th></tr>
 <tr><td>Steam (Valve Corporation, 미국)</td><td>Steam판 로그인 확인, 결제, 클라우드 저장</td><td>SteamID, 결제 정보, 세이브</td><td>해당 서비스 정책에 따름</td></tr>
+<tr><td>Google Play (Google LLC, 미국)</td><td>안드로이드 앱 배포, 결제 처리, 구매 확인과 환불 알림</td><td>구매 정보(구매 토큰·주문 번호·상품·시각·상태)</td><td>해당 서비스 정책에 따름</td></tr>
 <tr><td>Firebase (Google LLC, 미국 · 데이터는 대한민국 서울 지역 서버에 저장)</td><td>게임 서버: 진행 저장, 채팅, 기사단, 순위표, 웹판 구글 로그인</td><td>위 1번 게임 표의 정보</td><td>위 3번 기간</td></tr>
 <tr><td>원스토어 (원스토어 주식회사, 대한민국)</td><td>원스토어 웹판 실행과 결제 (결제는 열린 뒤부터)</td><td>원스토어 계정 확인 정보, 결제 정보</td><td>해당 서비스 정책에 따름</td></tr>
 <tr><td>FormSubmit (Devro LABS, 미국)</td><td>시험 신청서를 운영자 메일로 전달</td><td>신청서에 적은 내용</td><td>전달 후 해당 서비스 정책에 따름</td></tr>
@@ -265,7 +266,7 @@ PRIVACY = {
 <p>정보는 게임을 하거나 신청서를 보내거나 홈페이지에 접속할 때 인터넷(암호화 연결)으로 전달됩니다. 해외로 전달되는 것을 원하지 않으면 온라인 기능(서버 저장·채팅·기사단·순위표·결제)을 쓰지 않거나, 신청서 대신 메일로 문의하거나, 방문 통계를 허용하지 않으면 됩니다. 이때 해당 기능은 쓸 수 없습니다.</p>
 
 <h2>5. 지우는 방법</h2>
-<p>전자 파일은 되살릴 수 없는 방법으로 지웁니다. 백업과 복구용 사본은 보관 기간이 지나면 자동으로 덮어씁니다. 게임 계정은 게임 안 <strong>설정 → 계정 → 계정 삭제</strong>에서 바로 지울 수 있으며, 아래 7번의 메일로도 삭제를 요청할 수 있습니다.</p>
+<p>전자 파일은 되살릴 수 없는 방법으로 지웁니다. 백업과 복구용 사본은 보관 기간이 지나면 자동으로 덮어씁니다. 게임 계정은 게임 안 <strong>설정 → 계정 → 계정 삭제</strong>에서 바로 지울 수 있으며, 앱을 지웠거나 게임에 들어갈 수 없으면 <a href="/account-delete/">계정 삭제 요청 안내</a>에 따라 메일로 삭제를 요청할 수 있습니다.</p>
 
 <h2 id="analytics">6. 쿠키와 이 기기에 저장하는 정보</h2>
 <p>게임은 세이브와 설정을 이 기기(실행 파일 폴더 또는 브라우저 저장소)에도 저장하고, 광고·추적용 쿠키는 쓰지 않습니다. 홈페이지는 처음 방문할 때 방문 통계 쿠키를 써도 되는지 묻습니다. 「허용」을 누른 경우에만 구글 애널리틱스가 작동하고, IP 주소는 줄여서 보냅니다. 「허용 안 함」을 눌러도 홈페이지는 그대로 쓸 수 있습니다.</p>
@@ -282,7 +283,7 @@ PRIVACY = {
 </ul>
 
 <h2>9. 만 14세 미만 이용자</h2>
-<p>만 14세 미만은 외부 시험에 신청할 수 없습니다. 게임은 Steam·구글 계정 이용 규정에 따르며, 법정대리인의 동의 없이 미성년자가 결제한 경우 본인이나 법정대리인이 취소를 요청할 수 있습니다.</p>
+<p>만 14세 미만은 외부 시험에 신청할 수 없습니다. 게임은 IARC 12세 이용가이며, Steam·Google Play 각 스토어와 구글 계정의 연령 규정에 따릅니다. 법정대리인의 동의 없이 미성년자가 결제한 경우 본인이나 법정대리인이 취소를 요청할 수 있습니다.</p>
 
 <h2>10. 개인정보 보호책임자와 문의</h2>
 <p>개인정보 보호책임자: {OPERATOR_KO}<br>연락처: <a href="mailto:{MAIL}">{MAIL}</a> (평일 기준 2일 이내 답장)</p>
@@ -303,16 +304,16 @@ PRIVACY = {
 <div class="tablewrap"><table>
 <tr><th>When</th><th>What</th><th>Why</th></tr>
 <tr><td>Sign-in (Steam)</td><td>Steam account ID (SteamID), Steam nickname</td><td>Identify your account, save and restore progress</td></tr>
-<tr><td>Sign-in (web version, Google)</td><td>Your Google sign-in user ID (Firebase user ID). Your Google email, name and photo stay with Google's sign-in service (Firebase Authentication); the game server does not store them.</td><td>Identify your account, save and restore progress</td></tr>
+<tr><td>Sign-in (web version and Android app, Google)</td><td>Your Google sign-in user ID (Firebase user ID). In the Android app you sign in with a Google account you pick from the ones on your device. Your Google email, name and photo stay with Google's sign-in service (Firebase Authentication); the game server does not store them.</td><td>Identify your account, save and restore progress</td></tr>
 <tr><td>Server saves</td><td>Game progress (save data), recovery copies, in-game name, purchase and delivery records, free Crown Gem records, access records (time and game version), error logs</td><td>Saving and restoring progress, purchase delivery and refunds, abuse prevention, bug fixing</td></tr>
 <tr><td>Chat (world, order, direct)</td><td>Messages you send, chat name, public ID (a number that cannot be traced back to your account), time sent, filter and spam checks, chat bans, your direct-message list and DM setting</td><td>Deliver chat, stop abuse, spam and harassment</td></tr>
 <tr><td>Reports and blocks</td><td>The reported message and its text, the reason, public IDs and names of the reporter and the reported player, your block list</td><td>Review reports and take action, hide blocked players</td></tr>
 <tr><td>Knight orders</td><td>Order name and crest, member roster (public ID, name, role), join and leave times</td><td>Run orders and order chat</td></tr>
 <tr><td>Arena ranking</td><td>In-game name, points, defense team</td><td>Rankings and matchmaking</td></tr>
 <tr><td>Surveys and bug reports</td><td>What you send, game version and device info</td><td>Improve the game, fix bugs</td></tr>
-<tr><td>Purchases</td><td>Order number, product, amount, time, status</td><td>Confirm delivery, prevent double delivery, handle refunds</td></tr>
+<tr><td>Purchases</td><td>Order number, product, amount, time, status. For Google Play purchases we also receive the purchase token and Google order number.</td><td>Confirm delivery, prevent double delivery, handle refunds</td></tr>
 </table></div>
-<p>Card and bank details are handled by Valve (Steam) or the app store; we never receive them. We do not collect real names, phone numbers or national ID numbers.</p>
+<p>Card and bank details are handled by Valve (Steam) or app stores such as Google Play; we never receive them. We do not collect real names, phone numbers or national ID numbers.</p>
 <h3>The website</h3>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>What</th><th>Why</th></tr>
@@ -353,6 +354,7 @@ PRIVACY = {
 <div class="tablewrap"><table>
 <tr><th>Service (company, country)</th><th>Task</th><th>Data</th><th>Retention</th></tr>
 <tr><td>Steam (Valve Corporation, USA)</td><td>Steam sign-in, payment, cloud saves</td><td>SteamID, payment info, saves</td><td>Per the service's policy</td></tr>
+<tr><td>Google Play (Google LLC, USA)</td><td>Android app distribution, payment processing, purchase checks and refund notices</td><td>Purchase info (purchase token, order number, product, time, status)</td><td>Per the service's policy</td></tr>
 <tr><td>Firebase (Google LLC, USA · data stored in Seoul, Korea)</td><td>Game server: saves, chat, knight orders, rankings, web Google sign-in</td><td>The game data in section 1</td><td>As in section 3</td></tr>
 <tr><td>ONE store (ONE store Co., Ltd., Korea)</td><td>Running the ONE store web version and payment (once payment opens)</td><td>ONE store account check, payment info</td><td>Per the service's policy</td></tr>
 <tr><td>FormSubmit (Devro LABS, USA)</td><td>Forwards the playtest form to our inbox</td><td>What you enter in the form</td><td>Per the service's policy</td></tr>
@@ -363,7 +365,7 @@ PRIVACY = {
 <p>Data is sent over an encrypted internet connection when you play, send the form or visit the site. If you do not want it sent overseas, you can skip online features (server saves, chat, orders, rankings, payment), email us instead of using the form, or decline analytics; those features will then be unavailable.</p>
 
 <h2>5. Deletion</h2>
-<p>Electronic files are deleted so they cannot be recovered. Backups and recovery copies are overwritten when their period ends. You can delete your game account immediately in-game via <strong>Settings → Account → Delete account</strong>, or request deletion by email (section 7).</p>
+<p>Electronic files are deleted so they cannot be recovered. Backups and recovery copies are overwritten when their period ends. You can delete your game account immediately in-game via <strong>Settings → Account → Delete account</strong>. If you uninstalled the app or cannot get into the Game, follow the <a href="/en/account-delete/">account deletion request guide</a> to request deletion by email.</p>
 
 <h2 id="analytics">6. Cookies and data on your device</h2>
 <p>The Game also stores saves and settings on your device (the game folder or browser storage) and uses no advertising or tracking cookies. On your first visit the website asks whether we may use analytics cookies. Google Analytics runs only if you choose Allow, with IP addresses shortened. The site works the same if you decline.</p>
@@ -380,7 +382,7 @@ PRIVACY = {
 </ul>
 
 <h2>9. Children under 14</h2>
-<p>Children under 14 may not sign up for playtests. The Game follows Steam's and Google's account rules. If a minor pays without a guardian's consent, the minor or the guardian may ask for cancellation.</p>
+<p>Children under 14 may not sign up for playtests. The Game is rated IARC 12+ and follows the age rules of each store (Steam, Google Play) and of Google accounts. If a minor pays without a guardian's consent, the minor or the guardian may ask for cancellation.</p>
 
 <h2>10. Contact</h2>
 <p>Privacy officer: {OPERATOR_EN}, <a href="mailto:{MAIL}">{MAIL}</a> (reply within 2 business days, Korean time).</p>
@@ -463,10 +465,11 @@ STORE = {
 
 <h2>4. 결제와 환불</h2>
 <ul>
-<li>결제는 Steam판은 Steam 결제로만 합니다. 다른 나라 통화 가격은 Steam 가격표를 따릅니다.</li>
+<li>결제는 Steam판은 Steam 결제로, 안드로이드 앱은 Google Play 결제로만 합니다. 다른 나라 통화 가격은 각 스토어 가격표를 따릅니다.</li>
 <li>산 지 7일 안에 전혀 쓰지 않은 상품은 청약철회(환불)할 수 있습니다. 이미 쓴 왕관석, 받기 시작한 패스, 연 확률형 상품은 철회할 수 없고, 구매 화면에 미리 표시합니다.</li>
 <li>법정대리인 동의 없이 미성년자가 결제했다면 본인이나 법정대리인이 취소를 요청할 수 있습니다.</li>
-<li>환불 문의: Steam 고객지원 또는 <a href="mailto:{MAIL}">{MAIL}</a> (구매 일시·상품명을 적어 주세요).</li>
+<li>환불 신청: Steam 결제는 Steam 고객지원에서, Google Play 결제는 Google Play의 주문 내역(play.google.com 또는 Play 스토어 앱 → 결제 및 정기 결제 → 예산 및 기록)에서 환불을 요청하거나, <a href="mailto:{MAIL}">{MAIL}</a>로 구매 일시·상품명·게임 안 계정 코드를 보내 주세요. 확인 후 3영업일 안에 처리합니다.</li>
+<li>환불된 구매로 받은 왕관석과 상품은 게임에서 회수합니다.</li>
 </ul>""",
     ),
     "en": dict(
@@ -474,7 +477,7 @@ STORE = {
         description="Prices and contents of in-game purchases in Ashen Crown: Crown Gem packs, the Monthly Pass (₩5,500) and the Ashen Pass Premium (₩11,000), plus refunds.",
         h1="Prices",
         body=f"""<p class="lead">{GAME_EN} is free to play. These optional purchases are available in the game. Every random outcome is listed on the <a href="/en/odds/">odds page</a>.</p>
-<p class="meta">As of {STORE_UPDATED} · Korean won, VAT included · Not on sale yet (pre-release). If prices change at launch, this page is updated first. Prices in other currencies follow Steam's price table.</p>
+<p class="meta">As of {STORE_UPDATED} · Korean won, VAT included · Not on sale yet (pre-release). If prices change at launch, this page is updated first. Prices in other currencies follow each store's price table.</p>
 
 <h2>1. Crown Gems (premium currency)</h2>
 <p>Crown Gems pay for companion summons (160 per pull, 1,600 for 10) and gear summons (100 per pull, 1,000 for 10). Free and purchased Crown Gems have the same odds and pity.</p>
@@ -520,10 +523,11 @@ STORE = {
 
 <h2>4. Payment and refunds</h2>
 <ul>
-<li>On Steam, purchases go through Steam only.</li>
+<li>Purchases go through Steam on Steam and through Google Play in the Android app. Prices in other currencies follow each store's price table.</li>
 <li>Products left completely unused can be withdrawn (refunded) within 7 days. Spent gems, passes already started and opened random items cannot be withdrawn; this is shown on the purchase screen in advance.</li>
 <li>If a minor paid without a guardian's consent, the minor or the guardian may request cancellation.</li>
-<li>Refunds: Steam Support or <a href="mailto:{MAIL}">{MAIL}</a> with the purchase date and product name.</li>
+<li>Refunds: request them through Steam Support for Steam purchases, through your Google Play order history (play.google.com or the Play Store app → Payments &amp; subscriptions → Budget &amp; history) for Google Play purchases, or email <a href="mailto:{MAIL}">{MAIL}</a> with the purchase date, product name and your in-game account code. We process requests within 3 business days of confirmation.</li>
+<li>Crown Gems and items from a refunded purchase are taken back in the Game.</li>
 </ul>""",
     ),
 }
@@ -588,7 +592,7 @@ TERMS = {
 <li>게임은 Steam 계정, 구글 계정으로 로그인하거나 손님으로 이용할 수 있습니다.</li>
 <li>진행 기록은 기기와 운영자 서버(Steam판은 Steam 클라우드 포함)에 저장됩니다. 손님 기록은 기기에만 남을 수 있어, 앱을 지우거나 브라우저 기록을 지우면 사라질 수 있습니다.</li>
 <li>계정을 다른 사람에게 넘기거나 팔 수 없습니다.</li>
-<li>계정은 게임 안 설정에서 지우거나 메일로 삭제를 요청할 수 있습니다(<a href="../privacy/">개인정보 처리방침</a> 참고).</li>
+<li>계정은 게임 안 설정에서 지우거나 메일로 삭제를 요청할 수 있습니다(<a href="../account-delete/">계정 삭제 요청 안내</a>, <a href="../privacy/">개인정보 처리방침</a> 참고).</li>
 </ul>
 
 <h2>2. 유료 재화와 상품</h2>
@@ -631,7 +635,7 @@ TERMS = {
 <li>You can sign in with a Steam or Google account, or play as a guest.</li>
 <li>Progress is saved on your device and on the Operator's server (and Steam Cloud for the Steam version). Guest progress may exist only on your device and can be lost if you uninstall the app or clear browser data.</li>
 <li>You may not transfer or sell your account to anyone else.</li>
-<li>You can delete your account in the in-game Settings or request deletion by email (see the <a href="../privacy/">Privacy policy</a>).</li>
+<li>You can delete your account in the in-game Settings or request deletion by email (see the <a href="../account-delete/">account deletion guide</a> and the <a href="../privacy/">Privacy policy</a>).</li>
 </ul>
 
 <h2>2. Paid currency and products</h2>
@@ -664,6 +668,90 @@ TERMS = {
     ),
 }
 
+ACCOUNT_DELETE_UPDATED = "2027-01-01"  # 게임 server/core accountDelete.test.mjs 기준(지우는 것·남기는 것). Play 「데이터 보안」 계정 삭제 주소용
+ACCOUNT_DELETE = {
+    "ko": dict(
+        title="계정과 데이터 삭제 요청 | Ashen Crown 애션 크라운",
+        description="게임 「애션 크라운: 빈 왕좌의 새벽」(개발자 애션크라운 스튜디오)의 계정과 데이터를 지우는 방법입니다. 앱을 지운 뒤에도 메일로 삭제를 요청할 수 있습니다.",
+        h1="계정과 데이터 삭제 요청",
+        body=f"""<p class="lead">게임 「{GAME_KO}」(개발자 {OPERATOR_KO})의 계정과 서버에 저장된 데이터를 지우는 방법입니다. 앱을 지웠거나 게임에 들어갈 수 없어도 아래 2번으로 요청할 수 있습니다.</p>
+<p class="meta">마지막 수정 {ACCOUNT_DELETE_UPDATED}</p>
+
+<h2>1. 게임 안에서 바로 지우기</h2>
+<ol>
+<li>게임에 로그인한 뒤 <strong>설정</strong>을 엽니다.</li>
+<li><strong>계정</strong> 칸에서 <strong>계정 삭제</strong>를 누릅니다.</li>
+<li>확인 칸에 <strong>삭제</strong>를 입력하고 <strong>계정 영구 삭제</strong>를 누릅니다.</li>
+</ol>
+<p>서버에서 바로 지워지며 되돌릴 수 없습니다. 손님으로만 플레이해 서버 계정이 없다면, 앱을 지우거나 브라우저 기록을 지우면 기기에 남은 기록도 사라집니다.</p>
+
+<h2>2. 앱을 지웠거나 게임에 들어갈 수 없을 때</h2>
+<ol>
+<li><a href="mailto:{MAIL}?subject=%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">{MAIL}</a>로 메일을 보내 주세요. 제목은 「계정 삭제 요청」으로 적어 주세요.</li>
+<li>본문에 로그인에 쓴 방법(구글·Steam)과, 게임 안 계정 코드나 로그인에 쓴 구글 메일 주소 중 아는 것을 적어 주세요.</li>
+<li>본인 확인을 위해 같은 메일 주소로 한 번 더 여쭐 수 있습니다. 확인한 뒤 30일 안에 지우고 결과를 메일로 알려 드립니다.</li>
+</ol>
+
+<h2>3. 지우는 데이터</h2>
+<ul>
+<li>게임 진행 기록(세이브)과 세이브 복구용 사본</li>
+<li>게임 안 이름, 이용 기록</li>
+<li>채팅 이름과 보낸 글, 기사단 소속, 투기장 기록</li>
+<li>설문·버그 제보, 오류 기록</li>
+<li>웹판·안드로이드 앱 구글 로그인 계정 정보(Firebase 인증)</li>
+</ul>
+
+<h2>4. 남는 데이터와 보관 기간</h2>
+<div class="tablewrap"><table>
+<tr><th>정보</th><th>보관 기간</th><th>이유</th></tr>
+<tr><td>결제(계약·대금 지급) 기록</td><td>5년</td><td>전자상거래법에 따른 보관 의무</td></tr>
+<tr><td>조치한 신고 기록</td><td>조치를 마친 뒤 1년</td><td>분쟁·재발 확인</td></tr>
+<tr><td>이용 제한(차단) 기록과 삭제한 날짜</td><td>서비스를 운영하는 동안</td><td>차단을 피하려고 계정을 지우는 것을 막기 위해</td></tr>
+</table></div>
+<p>Steam·Google 계정 자체와 그 스토어의 구매 내역은 각 회사가 관리하므로 이 요청으로 지워지지 않습니다. 더 자세한 내용은 <a href="/privacy/">개인정보 처리방침</a>을 참고해 주세요.</p>""",
+    ),
+    "en": dict(
+        title="Request account and data deletion | Ashen Crown",
+        description="How to delete your account and data for Ashen Crown: Dawn of the Empty Throne (developer: Ashen Crown Studio), including by email after uninstalling the app.",
+        h1="Request account and data deletion",
+        body=f"""<p class="lead">How to delete your account and the data stored on our server for {GAME_EN} (developer: {OPERATOR_EN}). You can use option 2 even if you have uninstalled the app or cannot get into the Game. If this English text and the Korean version differ, the Korean version prevails.</p>
+<p class="meta">Last updated {ACCOUNT_DELETE_UPDATED}</p>
+
+<h2>1. Delete in the Game</h2>
+<ol>
+<li>Sign in and open <strong>Settings</strong>.</li>
+<li>Under <strong>Account</strong>, tap <strong>Delete account</strong>.</li>
+<li>Type <strong>DELETE</strong> in the confirmation box and tap <strong>Delete account permanently</strong>.</li>
+</ol>
+<p>Your data is deleted from the server right away and cannot be restored. If you only played as a guest and have no server account, uninstalling the app or clearing browser data also removes what is left on your device.</p>
+
+<h2>2. If you uninstalled the app or cannot get in</h2>
+<ol>
+<li>Email <a href="mailto:{MAIL}?subject=Account%20deletion%20request">{MAIL}</a> with the subject "Account deletion request".</li>
+<li>Tell us how you signed in (Google or Steam) and whichever you know: your in-game account code or the Google email you signed in with.</li>
+<li>We may reply once to the same address to confirm it is you. We delete your data within 30 days of confirmation and email you the result.</li>
+</ol>
+
+<h2>3. Data we delete</h2>
+<ul>
+<li>Game progress (saves) and save recovery copies</li>
+<li>In-game name and usage records</li>
+<li>Chat name and messages, knight order membership, arena records</li>
+<li>Surveys, bug reports and error logs</li>
+<li>Google sign-in account for the web version and Android app (Firebase Authentication)</li>
+</ul>
+
+<h2>4. Data we keep and for how long</h2>
+<div class="tablewrap"><table>
+<tr><th>Data</th><th>Kept for</th><th>Why</th></tr>
+<tr><td>Payment (contract and payment) records</td><td>5 years</td><td>Required by the Korean E-Commerce Act</td></tr>
+<tr><td>Reports we acted on</td><td>1 year after action</td><td>Disputes and repeat checks</td></tr>
+<tr><td>Restriction (ban) records and the deletion date</td><td>While the service runs</td><td>To stop people deleting accounts to escape a ban</td></tr>
+</table></div>
+<p>Your Steam or Google account itself and your purchase history in those stores are managed by those companies and are not deleted by this request. See the <a href="/en/privacy/">privacy policy</a> for details.</p>""",
+    ),
+}
+
 
 def build_all(root):
     out = []
@@ -671,6 +759,8 @@ def build_all(root):
         pre = "" if lang == "ko" else "en/"
         p = PRIVACY[lang]
         out.append((pre + "privacy/index.html", page(lang, "privacy", p["title"], p["description"], p["h1"], p["body"])))
+        ad = ACCOUNT_DELETE[lang]
+        out.append((pre + "account-delete/index.html", page(lang, "account-delete", ad["title"], ad["description"], ad["h1"], ad["body"])))
         tm = TERMS[lang]
         out.append((pre + "terms/index.html", page(lang, "terms", tm["title"], tm["description"], tm["h1"], tm["body"])))
         st = STORE[lang]
