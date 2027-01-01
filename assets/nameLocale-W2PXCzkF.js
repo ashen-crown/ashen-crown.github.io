@@ -1,1 +1,0 @@
-import{Jj as e,Kj as t,Qj as n,Wj as r}from"./serverClient-wJPl2bAs.js";function i(i){if(!i)return i??``;let a=t();if(a===`ko`)return i;let o=a===`ja`?e():void 0,s=r();return o?.SKILL_NAMES_JA[i]??o?.stageNameJa(i)??s?.SKILL_NAMES_EN[i]??s?.stageNameEn(i)??n(i)}export{i as t};
