@@ -1,1 +1,0 @@
-import{$j as e,rM as t,sM as n,tM as r}from"./serverClient-DkdDsvqm.js";function i(i){if(!i)return i??``;let a=r();if(a===`ko`)return i;let o=a===`ja`?t():void 0,s=e();return o?.SKILL_NAMES_JA[i]??o?.stageNameJa(i)??s?.SKILL_NAMES_EN[i]??s?.stageNameEn(i)??n(i)}export{i as t};
