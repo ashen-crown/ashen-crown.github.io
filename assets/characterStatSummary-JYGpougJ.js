@@ -1,0 +1,1 @@
+import{JD as e,rL as t,xm as n}from"./serverClient-B3TcXURc.js";function r(r,i){let a=!!t[r]&&n({defId:r})===`magic`,o=Math.floor((i.atk+i.attributes.magicAtk)*e({equipmentPassives:i.passives})),s=i.def+i.attributes.magicDef;return{magic:a,attackLabel:a?`MATK`:`ATK`,attack:a?o:i.atk,magicDef:s}}export{r as t};
