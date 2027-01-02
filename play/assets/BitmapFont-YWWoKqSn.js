@@ -1,0 +1,1 @@
+export{BitmapFont}from"./lib-BsyVwMf5.js";
