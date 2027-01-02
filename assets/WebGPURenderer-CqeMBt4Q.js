@@ -1,0 +1,1 @@
+export{WebGPURenderer}from"./lib-BsyVwMf5.js";
