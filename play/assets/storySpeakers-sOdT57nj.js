@@ -1,0 +1,1 @@
+function e(e){let t=new Map;for(let n of e){if(!n||!n.includes(`·`))continue;let[e,r]=n.split(`·`).map(e=>e.trim());e&&r&&!t.has(r)&&t.set(r,e)}return t}var t=e=>[...e].reduce((e,t)=>(e*31+t.charCodeAt(0))%360,17),n=e=>!e||e===`나레이터`?`해설`:e;export{t as n,e as r,n as t};

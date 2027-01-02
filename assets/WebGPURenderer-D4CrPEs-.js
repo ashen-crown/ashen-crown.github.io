@@ -1,1 +1,0 @@
-export{WebGPURenderer}from"./lib-DF3wO-zN.js";
