@@ -1,0 +1,1 @@
+function e(e){return e===`SSR`||e===`UR`}export{e as t};

@@ -9,17 +9,24 @@ const art={
  "field": "/img/home-0101/field.webp",
  "dragon-alt": "/img/home-0101/dragon-alt.webp",
  "k-card": "/img/home-0101/k-card.webp",
+ "raid-nirgal": "/img/home-0101/raid-nirgal.webp",
+ "raid-void": "/img/home-0101/raid-void.webp",
  "unit-baikan": "/img/home-0101/unit-baikan.webp",
  "face-baikan": "/img/home-0101/face-baikan.webp",
- "unit-seira": "/img/home-0101/unit-seira.webp",
- "face-seira": "/img/home-0101/face-seira.webp",
- "unit-leon": "/img/home-0101/unit-leon.webp",
- "face-leon": "/img/home-0101/face-leon.webp",
- "unit-narin": "/img/home-0101/unit-narin.webp",
- "face-narin": "/img/home-0101/face-narin.webp",
- "unit-bronwen": "/img/home-0101/unit-bronwen.webp",
- "face-bronwen": "/img/home-0101/face-bronwen.webp",
+ "unit-aurelia": "/img/home-0101/unit-aurelia.webp",
+ "face-aurelia": "/img/home-0101/face-aurelia.webp",
+ "unit-evelyn": "/img/home-0101/unit-evelyn.webp",
+ "face-evelyn": "/img/home-0101/face-evelyn.webp",
+ "unit-morga": "/img/home-0101/unit-morga.webp",
+ "face-morga": "/img/home-0101/face-morga.webp",
+ "unit-eila": "/img/home-0101/unit-eila.webp",
+ "face-eila": "/img/home-0101/face-eila.webp",
  "s1-raid-1": "/img/s1-raid-1.webp",
+ "shot-summon": "/img/home-0101/shot-summon.webp",
+ "s1-party": "/img/s1-party.webp",
+ "shot-forge": "/img/home-0101/shot-forge.webp",
+ "s1-crown": "/img/s1-crown.webp",
+ "s1-daily-dungeon": "/img/s1-daily-dungeon.webp",
  "auto-clash": "/img/home-0101/auto-clash.webp",
  "s1-sanctuary-1-v2": "/img/s1-sanctuary-1-v2.webp",
  "s1-lobby-mira": "/img/s1-lobby-mira.webp",
@@ -39,7 +46,7 @@ function choose(type,onSelect){
  opts.forEach((b,idx)=>{b.onclick=()=>{opts.forEach(el=>el.setAttribute('aria-pressed',el===b));onSelect(idx)};b.onkeydown=e=>{let next=e.key==='ArrowLeft'?idx-1:e.key==='ArrowRight'?idx+1:e.key==='Home'?0:e.key==='End'?opts.length-1:null;if(next===null)return;e.preventDefault();let target=opts[(next+opts.length)%opts.length];target.focus({preventScroll:true});target.click()}})
 }
 choose('cast',i=>{let [key,name,job,history]=cast[i];$('#character').dataset.id=key;paint($('#character'),'unit-'+key,name);$('#member').textContent=name;$('#job').textContent=job;$('#story').textContent=history});
-choose('boss',i=>{let [key,name,area,event,story]=bosses[i];$('#raid').dataset.foe=i;paint($('#bossArt'),key,name+(english?' artwork':' 원화'));$('.place').textContent=area;$('#event').textContent=event;$('#legend').textContent=story});
+choose('boss',i=>{let [key,name,area,event,story,unlock]=bosses[i];$('#unlock').textContent=unlock;$('#raid').dataset.foe=i;paint($('#bossArt'),key,name+(english?' artwork':' 원화'));$('.place').textContent=area;$('#event').textContent=event;$('#legend').textContent=story});
 let current=0;const zoom=$('#lightbox');
 function showShot(i){current=(i+shots.length)%shots.length;let [key,name,head,story]=shots[current];let alt=name+(english?' screenshot':' 실제 게임 화면');paint($('#screen'),key,alt);$('#headline').textContent=head;$('#summary').textContent=story;all('.counter').forEach(t=>t.textContent=(current+1)+' / '+shots.length);all('[data-slide]').forEach((b,j)=>b.setAttribute('aria-pressed',j===current));if(zoom.open){paint($('#large'),key,alt);$('#lightlabel').textContent=name}}
 choose('slide',showShot);all('[data-shift]').forEach(b=>b.onclick=()=>showShot(current+Number(b.dataset.shift)));

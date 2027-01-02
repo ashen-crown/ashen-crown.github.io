@@ -10,8 +10,8 @@ from pathlib import Path
 
 SOURCE = Path(__file__).resolve().parent / "data/probability-disclosure.md"
 # Game repository commit the copy came from (checked with `probability-disclosure.mjs --check`).
-SOURCE_COMMIT = "76bdb58"
-SOURCE_DATE = "2026-12-07"
+SOURCE_COMMIT = "7deb6863"
+SOURCE_DATE = "2027-01-02"
 
 # Long tables fold away so the page stays readable on a phone.
 FOLD = {"동료별 확률 (배너별)": "배너별 동료 확률 전체 보기", "장비별 확률": "장비별 확률 전체 보기"}
@@ -169,11 +169,12 @@ def render_en():
 </ul>
 
 <h2>3. Mythic crafting</h2>
-<p>Success starts at 30% and rises by 10 percentage points for that Mythic after each failure. The 8th try always succeeds; crafting resets the count. On failure, Primal Embers and gold are lost and 50% of Mythic fragments and story materials are returned.</p>
+<p>Each Mythic's recipe fragment drops from its assigned battles at 2% on Normal, 5% on Hard and 10% on Hell (battles without a difficulty count as Normal; Spirit King trials count as Hell), one at a time. Each Mythic gives at most 1 fragment per week (resets Monday); 7 fragments register the recipe permanently and it stops dropping. After completing a recipe, 3 leftover fragments can be exchanged for 1 fragment of one incomplete Mythic, chosen with equal odds. Titles do not change crafting odds.</p>
+<p>Success starts at 10% and rises by 5 percentage points for that Mythic after each failure. The 19th try always succeeds; crafting resets the count. On failure, Primal Embers and gold are lost and 50% of Mythic fragments and story materials are returned (rounded down).</p>
 <div class="tablewrap"><table class="odds"><thead><tr><th class="num">Try</th><th class="num">Success</th></tr></thead><tbody>{craft}</tbody></table></div>
 
 <h2>4. Gear enhancement</h2>
-<p>+1 to +7 always succeed. A Blessed Enhancement Stone adds 15 percentage points. Each failure builds "momentum"; at 100% the next attempt always succeeds.</p>
+<p>+1 to +7 always succeed. A Blessed Enhancement Stone adds 10 percentage points at +8 to +10, 6 at +11 to +13, 3 at +14 to +16 and 1 at +17 to +20. Each failure builds "momentum"; at 100% the next attempt always succeeds.</p>
 <div class="tablewrap"><table class="odds"><thead><tr><th class="num">Target</th><th class="num">Success</th><th class="num">With Blessed Stone</th></tr></thead><tbody>{enh}</tbody></table></div>
 
 <h2>5. Gear boxes</h2>

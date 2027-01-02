@@ -47,7 +47,7 @@ def verify(prefix):
             assert local.is_file(), local
         elif u.fragment:
             assert u.fragment in parsed.ids, url
-    for attr, n in (("cast", 5), ("boss", 2), ("slide", 5)):
+    for attr, n in (("cast", 5), ("boss", 4), ("slide", 10)):
         assert [a["data-"+attr] for a in parsed.attrs if "data-"+attr in a] == list(map(str, range(n)))
     form = next(a for a in parsed.attrs if a.get("id") == "playtest-form")
     assert form["action"] == "https://formsubmit.co/ashencrown.support@gmail.com"
