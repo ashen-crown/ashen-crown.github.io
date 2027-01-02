@@ -1,1 +1,0 @@
-import{dM as e,hM as t,pM as n,yM as r}from"./serverClient-D-RRWbgz.js";function i(i){if(!i)return i??``;let a=n();if(a===`ko`)return i;let o=a===`ja`?t():void 0,s=e();return o?.SKILL_NAMES_JA[i]??o?.stageNameJa(i)??s?.SKILL_NAMES_EN[i]??s?.stageNameEn(i)??r(i)}export{i as t};
