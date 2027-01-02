@@ -1,0 +1,1 @@
+var e;function t(t){e={tab:`sanctuary`,tower:t}}function n(){return e}function r(){e=void 0}export{n,t as r,r as t};
