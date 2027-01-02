@@ -18,7 +18,7 @@ ODDS = {
 
 BASE = "https://ashen-crown.github.io/"
 MAIL = "ashencrown.support@gmail.com"
-UPDATED = "2027-01-01"  # 개인정보 방침 마지막 수정(1/1 안드로이드 앱 구글 로그인·Google Play 결제·앱 밖 계정 삭제 안내 추가, 초안)
+UPDATED = "2027-01-02"  # 개인정보 방침 마지막 수정(1/1 안드로이드 앱 구글 로그인·Google Play 결제·앱 밖 계정 삭제 안내 추가, 초안)
 STORE_UPDATED = "2027-01-01"  # 게임 main 5a6543c 기준(월간·잿빛 패스 보상 #810·#917)
 
 CSS = """
@@ -215,6 +215,7 @@ PRIVACY = {
 <tr><td>결제</td><td>주문 번호, 상품, 금액, 결제 시각, 결제 상태. Google Play 결제는 구매 확인 번호(구매 토큰)와 Google 주문 번호도 받습니다.</td><td>구매 지급 확인, 중복 지급·환불 처리</td></tr>
 </table></div>
 <p>결제 카드·계좌 정보는 Valve(Steam)나 Google Play 같은 앱 마켓이 처리하며 운영자는 받지 않습니다. 실명·전화번호·주민등록번호는 받지 않습니다.</p>
+<p>게임 표의 정보는 게임 이용 계약을 지키는 데 꼭 필요해 따로 동의를 받지 않고 처리합니다(개인정보 보호법 제15조 제1항 제4호). 홈페이지 신청서는 보내실 때 동의를 받고, 방문 통계는 허용한 경우에만 씁니다.</p>
 <h3>홈페이지</h3>
 <div class="tablewrap"><table>
 <tr><th>언제</th><th>받는 정보</th><th>이유</th></tr>
@@ -226,7 +227,7 @@ PRIVACY = {
 <h2 id="chat">2. 채팅에서 다른 사람에게 보이는 것과 신고·차단</h2>
 <ul>
 <li>채팅은 계정 레벨 10부터 쓸 수 있습니다. 채팅 이름과 보낸 글은 그 방에 있는 다른 플레이어에게 보입니다. 1:1 대화는 나와 상대만 봅니다.</li>
-<li>보내는 글은 서버가 먼저 검사해 욕설·개인정보(전화번호 등)·광고로 보이는 글을 막습니다. 짧은 시간에 여러 번 걸리면 일정 시간 채팅이 자동으로 금지됩니다.</li>
+<li>보내는 글은 서버가 먼저 검사해 욕설·개인정보(전화번호 등)·광고로 보이는 글을 막습니다. 짧은 시간에 여러 번 걸리면 일정 시간 채팅이 자동으로 금지됩니다. 자동으로 막히거나 금지된 것에 대해 메일로 이유 설명이나 운영자의 다시 확인을 요청할 수 있습니다.</li>
 <li>글마다 신고할 수 있고, 신고하면서 그 사람을 바로 차단할 수 있습니다. 서로 다른 세 명이 신고한 글은 운영자가 확인하기 전까지 자동으로 가려집니다.</li>
 <li>운영자는 신고된 글과 그 신고 내용을 확인해 글을 가리거나 채팅을 금지할 수 있습니다. 신고가 없는 1:1 대화는 운영자가 열어 보지 않습니다.</li>
 <li>차단한 사람의 글과 1:1 대화는 내 화면에 보이지 않고, 그 사람은 나에게 1:1 대화를 보낼 수 없습니다.</li>
@@ -242,7 +243,9 @@ PRIVACY = {
 <tr><td>기사단 채팅·1:1 대화 글</td><td>보낸 뒤 30일이 지나면 자동으로 지움</td></tr>
 <tr><td>신고 기록</td><td>조치를 마친 뒤 1년</td></tr>
 <tr><td>설문·버그 제보</td><td>1년</td></tr>
-<tr><td>결제(계약·대금 지급) 기록</td><td>5년 (전자상거래법)</td></tr>
+<tr><td>계약·청약철회, 대금 결제·상품 지급 기록</td><td>5년 (전자상거래법)</td></tr>
+<tr><td>결제·환불 관련 불만과 분쟁 처리 기록</td><td>3년 (전자상거래법)</td></tr>
+<tr><td>계정을 지운 뒤 남기는 이용 제한(차단) 기록과 삭제한 날짜</td><td>서비스를 운영하는 동안 (차단을 피하려고 계정을 지우는 것을 막기 위해)</td></tr>
 <tr><td>접속 기록</td><td>3개월 (통신비밀보호법)</td></tr>
 <tr><td>외부 시험 신청 정보</td><td>해당 외부 시험이 끝난 뒤 30일 이내</td></tr>
 <tr><td>문의 메일</td><td>답변을 마친 뒤 1년</td></tr>
@@ -264,6 +267,7 @@ PRIVACY = {
 <tr><td>GitHub Pages (GitHub, Inc., 미국)</td><td>홈페이지·웹판 호스팅</td><td>접속 기록 (IP 주소 등)</td><td>해당 서비스 정책에 따름</td></tr>
 </table></div>
 <p>정보는 게임을 하거나 신청서를 보내거나 홈페이지에 접속할 때 인터넷(암호화 연결)으로 전달됩니다. 해외로 전달되는 것을 원하지 않으면 온라인 기능(서버 저장·채팅·기사단·순위표·결제)을 쓰지 않거나, 신청서 대신 메일로 문의하거나, 방문 통계를 허용하지 않으면 됩니다. 이때 해당 기능은 쓸 수 없습니다.</p>
+<p>해외로 보내는 근거: 이용 계약을 맺고 지키는 데 필요한 처리 위탁·보관이며, 위 내용을 이 방침에 공개합니다(개인정보 보호법 제28조의8 제1항 제3호). 받는 곳의 개인정보 문의 창구: Valve(Steam) <a href="https://store.steampowered.com/privacy_agreement/">store.steampowered.com/privacy_agreement</a>, Google(Google Play·Firebase·Gmail·Google Analytics) <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>, Devro LABS(FormSubmit) <a href="https://formsubmit.co/">formsubmit.co</a>, GitHub <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보 안내</a>.</p>
 
 <h2>5. 지우는 방법</h2>
 <p>전자 파일은 되살릴 수 없는 방법으로 지웁니다. 백업과 복구용 사본은 보관 기간이 지나면 자동으로 덮어씁니다. 게임 계정은 게임 안 <strong>설정 → 계정 → 계정 삭제</strong>에서 바로 지울 수 있으며, 앱을 지웠거나 게임에 들어갈 수 없으면 <a href="/account-delete/">계정 삭제 요청 안내</a>에 따라 메일로 삭제를 요청할 수 있습니다.</p>
@@ -284,9 +288,10 @@ PRIVACY = {
 
 <h2>9. 만 14세 미만 이용자</h2>
 <p>만 14세 미만은 외부 시험에 신청할 수 없습니다. 게임은 IARC 12세 이용가이며, Steam·Google Play 각 스토어와 구글 계정의 연령 규정에 따릅니다. 법정대리인의 동의 없이 미성년자가 결제한 경우 본인이나 법정대리인이 취소를 요청할 수 있습니다.</p>
+<p>만 14세 미만 아동의 개인정보는 법정대리인의 동의 없이 받지 않으며, 동의 없이 받은 것을 알게 되면 바로 지웁니다. 법정대리인은 아동의 정보를 보여 달라고, 고쳐 달라고, 지워 달라고 요청할 수 있습니다.</p>
 
 <h2>10. 개인정보 보호책임자와 문의</h2>
-<p>개인정보 보호책임자: {OPERATOR_KO}<br>연락처: <a href="mailto:{MAIL}">{MAIL}</a> (평일 기준 2일 이내 답장)</p>
+<p>개인정보 보호책임자: {OPERATOR_KO} 대표<br>연락처: <a href="mailto:{MAIL}">{MAIL}</a> (평일 기준 2일 이내 답장)</p>
 <p>개인정보 침해 신고와 상담은 개인정보침해신고센터(privacy.kisa.or.kr, 국번 없이 118), 개인정보분쟁조정위원회(kopico.go.kr, 1833-6972), 대검찰청(국번 없이 1301), 경찰청(ecrm.police.go.kr, 국번 없이 182)에서도 받을 수 있습니다.</p>
 
 <h2>11. 바뀌는 경우</h2>
@@ -314,6 +319,7 @@ PRIVACY = {
 <tr><td>Purchases</td><td>Order number, product, amount, time, status. For Google Play purchases we also receive the purchase token and Google order number.</td><td>Confirm delivery, prevent double delivery, handle refunds</td></tr>
 </table></div>
 <p>Card and bank details are handled by Valve (Steam) or app stores such as Google Play; we never receive them. We do not collect real names, phone numbers or national ID numbers.</p>
+<p>The game data above is processed without separate consent because it is necessary to perform our game contract with you (Korean Personal Information Protection Act, Article 15(1)(4)). The website form is sent with your consent, and visit statistics run only if you allow them.</p>
 <h3>The website</h3>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>What</th><th>Why</th></tr>
@@ -325,7 +331,7 @@ PRIVACY = {
 <h2 id="chat">2. What others see in chat, reports and blocks</h2>
 <ul>
 <li>Chat opens at account level 10. Your chat name and messages are visible to other players in that room. Direct messages are visible only to you and the other player.</li>
-<li>The server checks every message first and blocks profanity, personal information (such as phone numbers) and advertising. Repeated hits lead to an automatic, temporary chat ban.</li>
+<li>The server checks every message first and blocks profanity, personal information (such as phone numbers) and advertising. Repeated hits lead to an automatic, temporary chat ban. You can email us to ask why a message was blocked or a ban applied, or to have a person review it.</li>
 <li>You can report any message and block its sender at the same time. A message reported by three different players is hidden until we review it.</li>
 <li>We review reported messages and may hide them or ban chat. We do not open direct messages that have not been reported.</li>
 <li>Messages from players you block are hidden from you, and they cannot send you direct messages.</li>
@@ -341,7 +347,9 @@ PRIVACY = {
 <tr><td>Order chat and direct messages</td><td>Deleted automatically 30 days after sending</td></tr>
 <tr><td>Report records</td><td>1 year after the case is closed</td></tr>
 <tr><td>Surveys and bug reports</td><td>1 year</td></tr>
-<tr><td>Payment records</td><td>5 years (Korean E-Commerce Act)</td></tr>
+<tr><td>Contract, withdrawal, payment and delivery records</td><td>5 years (Korean E-Commerce Act)</td></tr>
+<tr><td>Records of payment or refund complaints and disputes</td><td>3 years (Korean E-Commerce Act)</td></tr>
+<tr><td>Restriction (ban) records and the deletion date kept after an account is deleted</td><td>While the service runs (to stop people deleting accounts to escape a ban)</td></tr>
 <tr><td>Access records</td><td>3 months (Korean Protection of Communications Secrets Act)</td></tr>
 <tr><td>Playtest sign-ups</td><td>Within 30 days after that playtest ends</td></tr>
 <tr><td>Emails</td><td>1 year after we reply</td></tr>
@@ -363,6 +371,7 @@ PRIVACY = {
 <tr><td>GitHub Pages (GitHub, Inc., USA)</td><td>Hosts the website and web version</td><td>Access logs (such as IP address)</td><td>Per the service's policy</td></tr>
 </table></div>
 <p>Data is sent over an encrypted internet connection when you play, send the form or visit the site. If you do not want it sent overseas, you can skip online features (server saves, chat, orders, rankings, payment), email us instead of using the form, or decline analytics; those features will then be unavailable.</p>
+<p>Legal basis for the overseas transfer: it is processing and storage outsourced to perform our contract with you, disclosed in this policy (Korean Personal Information Protection Act, Article 28-8(1)(3)). Privacy contacts of the recipients: Valve (Steam) <a href="https://store.steampowered.com/privacy_agreement/">store.steampowered.com/privacy_agreement</a>, Google (Google Play, Firebase, Gmail, Google Analytics) <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>, Devro LABS (FormSubmit) <a href="https://formsubmit.co/">formsubmit.co</a>, GitHub <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
 
 <h2>5. Deletion</h2>
 <p>Electronic files are deleted so they cannot be recovered. Backups and recovery copies are overwritten when their period ends. You can delete your game account immediately in-game via <strong>Settings → Account → Delete account</strong>. If you uninstalled the app or cannot get into the Game, follow the <a href="/en/account-delete/">account deletion request guide</a> to request deletion by email.</p>
@@ -383,9 +392,10 @@ PRIVACY = {
 
 <h2>9. Children under 14</h2>
 <p>Children under 14 may not sign up for playtests. The Game is rated IARC 12+ and follows the age rules of each store (Steam, Google Play) and of Google accounts. If a minor pays without a guardian's consent, the minor or the guardian may ask for cancellation.</p>
+<p>We do not collect personal data of children under 14 without a legal guardian's consent, and delete it as soon as we learn it was collected without consent. A guardian may ask to see, correct or delete the child's data.</p>
 
 <h2>10. Contact</h2>
-<p>Privacy officer: {OPERATOR_EN}, <a href="mailto:{MAIL}">{MAIL}</a> (reply within 2 business days, Korean time).</p>
+<p>Privacy officer: Representative of {OPERATOR_EN}, <a href="mailto:{MAIL}">{MAIL}</a> (reply within 2 business days, Korean time).</p>
 
 <h2>11. Changes</h2>
 <p>If this policy changes, we announce the date and the changes on this page and in the Game 7 days before they take effect (30 days if unfavorable to you).</p>""",
@@ -668,7 +678,7 @@ TERMS = {
     ),
 }
 
-ACCOUNT_DELETE_UPDATED = "2027-01-01"  # 게임 server/core accountDelete.test.mjs 기준(지우는 것·남기는 것). Play 「데이터 보안」 계정 삭제 주소용
+ACCOUNT_DELETE_UPDATED = "2027-01-02"  # 게임 server/core accountDelete.test.mjs 기준(지우는 것·남기는 것). Play 「데이터 보안」 계정 삭제 주소용
 ACCOUNT_DELETE = {
     "ko": dict(
         title="계정과 데이터 삭제 요청 | Ashen Crown 애션 크라운",
@@ -704,7 +714,8 @@ ACCOUNT_DELETE = {
 <h2>4. 남는 데이터와 보관 기간</h2>
 <div class="tablewrap"><table>
 <tr><th>정보</th><th>보관 기간</th><th>이유</th></tr>
-<tr><td>결제(계약·대금 지급) 기록</td><td>5년</td><td>전자상거래법에 따른 보관 의무</td></tr>
+<tr><td>계약·청약철회, 대금 결제·상품 지급 기록</td><td>5년</td><td>전자상거래법에 따른 보관 의무</td></tr>
+<tr><td>결제·환불 관련 불만과 분쟁 처리 기록(문의 메일 포함)</td><td>3년</td><td>전자상거래법에 따른 보관 의무</td></tr>
 <tr><td>조치한 신고 기록</td><td>조치를 마친 뒤 1년</td><td>분쟁·재발 확인</td></tr>
 <tr><td>이용 제한(차단) 기록과 삭제한 날짜</td><td>서비스를 운영하는 동안</td><td>차단을 피하려고 계정을 지우는 것을 막기 위해</td></tr>
 </table></div>
@@ -744,7 +755,8 @@ ACCOUNT_DELETE = {
 <h2>4. Data we keep and for how long</h2>
 <div class="tablewrap"><table>
 <tr><th>Data</th><th>Kept for</th><th>Why</th></tr>
-<tr><td>Payment (contract and payment) records</td><td>5 years</td><td>Required by the Korean E-Commerce Act</td></tr>
+<tr><td>Contract, withdrawal, payment and delivery records</td><td>5 years</td><td>Required by the Korean E-Commerce Act</td></tr>
+<tr><td>Records of payment or refund complaints and disputes (including emails)</td><td>3 years</td><td>Required by the Korean E-Commerce Act</td></tr>
 <tr><td>Reports we acted on</td><td>1 year after action</td><td>Disputes and repeat checks</td></tr>
 <tr><td>Restriction (ban) records and the deletion date</td><td>While the service runs</td><td>To stop people deleting accounts to escape a ban</td></tr>
 </table></div>
